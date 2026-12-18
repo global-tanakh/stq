@@ -1,0 +1,3 @@
+# full alignment, bcv-commons compact-alignments format (scripts/full_align.py)
+# text f6b952bad48074adb2b4d6fc5fa0a5359eb31a6ec17f314d3b91b67fc552a28b
+38	0:1 1:9 2:8 3:12 4:13 5:14-15 6:16-17	0:0 2:6 3:7 4:11 5:16 6:18 u1@3 +2,3,4,5,10	b

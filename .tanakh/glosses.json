@@ -1,0 +1,16611 @@
+{
+"format": "make-tanakh-glosses/1",
+"language": "stq",
+"source": {
+"repo": "larsgson/make-tanakh-work",
+"commit": "11031214",
+"editions": [
+"stq_BSB"
+],
+"chapters": 132
+},
+"licence": "CC0-1.0 (counts from our drafts); lexemes: MACULA Hebrew (WLC) via lexeme-spine-macula, CC BY 4.0",
+"lexemes": {
+"hbo:0001": [
+[
+"foar",
+46
+],
+[
+"fóaroolden",
+16
+],
+[
+"foaren",
+4
+],
+[
+"hœus",
+1
+]
+],
+"hbo:0001b": [
+[
+"dän",
+1
+]
+],
+"hbo:0006": [
+[
+"wisse",
+1
+],
+[
+"fernäilen",
+1
+]
+],
+"hbo:0014": [
+[
+"wiel",
+2
+]
+],
+"hbo:0015a": [
+[
+"foar",
+1
+]
+],
+"hbo:0033": [
+[
+"abiesriter",
+1
+]
+],
+"hbo:0041": [
+[
+"abinadab",
+1
+]
+],
+"hbo:0056": [
+[
+"hiede trœur",
+1
+],
+[
+"kloagje",
+1
+]
+],
+"hbo:0057": [
+[
+"trœur",
+1
+]
+],
+"hbo:0060": [
+[
+"trœur",
+2
+]
+],
+"hbo:0061": [
+[
+"noa",
+1
+]
+],
+"hbo:0065": [
+[
+"abel mehola",
+1
+]
+],
+"hbo:0068": [
+[
+"steen",
+5
+],
+[
+"stene",
+3
+],
+[
+"hailstene",
+1
+]
+],
+"hbo:0085": [
+[
+"abraham",
+45
+],
+[
+"abrahams",
+3
+],
+[
+"abraham abraham",
+1
+]
+],
+"hbo:0086": [
+[
+"ap kniebele",
+1
+]
+],
+"hbo:0087": [
+[
+"abram",
+29
+]
+],
+"hbo:0113": [
+[
+"here",
+16
+],
+[
+"sin here",
+1
+]
+],
+"hbo:0120": [
+[
+"moanske",
+27
+],
+[
+"moanskene",
+4
+],
+[
+"adam",
+1
+]
+],
+"hbo:0121": [
+[
+"adam",
+2
+]
+],
+"hbo:0121a": [
+[
+"adam",
+1
+]
+],
+"hbo:0122": [
+[
+"rode",
+1
+]
+],
+"hbo:0123": [
+[
+"edom",
+1
+]
+],
+"hbo:0127": [
+[
+"grœunde",
+11
+],
+[
+"äide",
+9
+],
+[
+"lound",
+1
+]
+],
+"hbo:0132": [
+[
+"rood",
+2
+]
+],
+"hbo:0134": [
+[
+"sokkele",
+1
+]
+],
+"hbo:0136": [
+[
+"here",
+8
+]
+],
+"hbo:0139": [
+[
+"adoni zedek",
+1
+]
+],
+"hbo:0151": [
+[
+"adoram",
+1
+]
+],
+"hbo:0155": [
+[
+"wäiden",
+1
+]
+],
+"hbo:0157": [
+[
+"hiede ljoof",
+4
+],
+[
+"ljoof häbe",
+2
+],
+[
+"du ljoof hääst",
+1
+],
+[
+"hiede ljauer",
+1
+],
+[
+"ljauer hiede",
+1
+],
+[
+"ljoof häben",
+1
+]
+],
+"hbo:0160": [
+[
+"ljoof",
+1
+]
+],
+"hbo:0168": [
+[
+"tält",
+6
+],
+[
+"tälte",
+5
+],
+[
+"hutte",
+2
+]
+],
+"hbo:0175": [
+[
+"aaron",
+24
+]
+],
+"hbo:0176": [
+[
+"of",
+1
+]
+],
+"hbo:0182": [
+[
+"uum",
+1
+]
+],
+"hbo:0194": [
+[
+"kon weze",
+1
+],
+[
+"mœgelk",
+1
+]
+],
+"hbo:0199": [
+[
+"weer",
+1
+]
+],
+"hbo:0212": [
+[
+"rääde",
+1
+]
+],
+"hbo:0213": [
+[
+"gau",
+1
+]
+],
+"hbo:0215": [
+[
+"skienen",
+2
+],
+[
+"ljoacht reken",
+1
+],
+[
+"ljuchte",
+1
+]
+],
+"hbo:0216": [
+[
+"ljoacht",
+9
+]
+],
+"hbo:0223": [
+[
+"urija",
+3
+]
+],
+"hbo:0226": [
+[
+"tekene",
+5
+],
+[
+"teken",
+4
+]
+],
+"hbo:0227": [
+[
+"tied",
+2
+],
+[
+"sunt",
+2
+],
+[
+"do",
+1
+]
+],
+"hbo:0241": [
+[
+"ore",
+3
+],
+[
+"fóar ore",
+1
+]
+],
+"hbo:0251": [
+[
+"brœre",
+34
+],
+[
+"brœur",
+25
+],
+[
+"eenuur",
+3
+],
+[
+"uur",
+2
+]
+],
+"hbo:0256": [
+[
+"ahab",
+8
+]
+],
+"hbo:0259": [
+[
+"aan",
+21
+],
+[
+"eerste",
+7
+],
+[
+"een",
+6
+],
+[
+"insen",
+2
+],
+[
+"uur",
+2
+],
+[
+"glieke",
+1
+],
+[
+"poor",
+1
+],
+[
+"alven",
+1
+]
+],
+"hbo:0260": [
+[
+"gäärs",
+1
+]
+],
+"hbo:0269": [
+[
+"suster",
+6
+]
+],
+"hbo:0270": [
+[
+"fääst waas",
+1
+],
+[
+"hoolde fääst",
+1
+],
+[
+"kregen oaindum",
+1
+],
+[
+"nim",
+1
+]
+],
+"hbo:0272": [
+[
+"oaindum",
+2
+]
+],
+"hbo:0305": [
+[
+"ach wan",
+1
+]
+],
+"hbo:0310": [
+[
+"ätter",
+27
+],
+[
+"deerätter",
+4
+],
+[
+"mäd",
+2
+],
+[
+"bäte",
+1
+],
+[
+"an siede",
+1
+],
+[
+"ook",
+1
+],
+[
+"bie",
+1
+],
+[
+"foulgede",
+1
+]
+],
+"hbo:0312": [
+[
+"uur",
+10
+],
+[
+"uurswälke",
+4
+],
+[
+"kumende",
+1
+],
+[
+"noch uur",
+1
+],
+[
+"n uur",
+1
+]
+],
+"hbo:0314": [
+[
+"lääste",
+1
+]
+],
+"hbo:0322": [
+[
+"wier",
+1
+]
+],
+"hbo:0335": [
+[
+"wier",
+1
+]
+],
+"hbo:0339": [
+[
+"kuste",
+1
+]
+],
+"hbo:0341": [
+[
+"fäinde",
+10
+],
+[
+"fiende",
+1
+]
+],
+"hbo:0342": [
+[
+"fäindskup",
+1
+]
+],
+"hbo:0346": [
+[
+"wier",
+1
+]
+],
+"hbo:0348": [
+[
+"isebel",
+1
+]
+],
+"hbo:0349": [
+[
+"wo",
+2
+]
+],
+"hbo:0352": [
+[
+"ram",
+2
+]
+],
+"hbo:0357": [
+[
+"ajalon",
+1
+]
+],
+"hbo:0362": [
+[
+"elim",
+2
+]
+],
+"hbo:0367": [
+[
+"freze",
+1
+]
+],
+"hbo:0369": [
+[
+"nit",
+11
+],
+[
+"nemens",
+9
+],
+[
+"naan",
+8
+],
+[
+"neen",
+3
+],
+[
+"waas neen",
+3
+],
+[
+"koom neen",
+2
+],
+[
+"waas naan",
+1
+],
+[
+"uurs",
+1
+]
+],
+"hbo:0370": [
+[
+"wierfon",
+1
+]
+],
+"hbo:0376": [
+[
+"mon",
+34
+],
+[
+"monljude",
+31
+],
+[
+"älk",
+11
+],
+[
+"nemens",
+5
+],
+[
+"aan",
+4
+],
+[
+"ägypter",
+2
+],
+[
+"hebräer",
+2
+],
+[
+"moanske",
+2
+]
+],
+"hbo:0386": [
+[
+"stede",
+1
+]
+],
+"hbo:0389": [
+[
+"bloot",
+2
+],
+[
+"man",
+2
+],
+[
+"juust",
+1
+],
+[
+"as",
+1
+]
+],
+"hbo:0398": [
+[
+"íete",
+11
+],
+[
+"skääst íete",
+6
+],
+[
+"eet",
+6
+],
+[
+"íeten",
+6
+],
+[
+"skällen íete",
+2
+],
+[
+"it",
+2
+],
+[
+"häd frieten",
+2
+],
+[
+"koanst íete",
+1
+]
+],
+"hbo:0400": [
+[
+"spieze",
+5
+],
+[
+"íete",
+1
+],
+[
+"íeten",
+1
+]
+],
+"hbo:0402": [
+[
+"spieze",
+1
+],
+[
+"íeten",
+1
+]
+],
+"hbo:0408": [
+[
+"nit",
+22
+],
+[
+"niks",
+1
+],
+[
+"noa",
+1
+]
+],
+"hbo:0410": [
+[
+"god",
+8
+]
+],
+"hbo:0413": [
+[
+"tou",
+245
+],
+[
+"in",
+25
+],
+[
+"ap",
+14
+],
+[
+"an",
+8
+],
+[
+"him",
+8
+],
+[
+"bie",
+7
+],
+[
+"in oun",
+6
+],
+[
+"ätter",
+5
+]
+],
+"hbo:0423": [
+[
+"eed",
+1
+]
+],
+"hbo:0424": [
+[
+"eke",
+1
+]
+],
+"hbo:0426": [
+[
+"god",
+1
+]
+],
+"hbo:0428": [
+[
+"dusse",
+12
+],
+[
+"dät",
+6
+],
+[
+"him",
+1
+],
+[
+"glieke",
+1
+],
+[
+"so",
+1
+]
+],
+"hbo:0430": [
+[
+"god",
+193
+],
+[
+"gode",
+20
+],
+[
+"goddes",
+17
+]
+],
+"hbo:0435": [
+[
+"elul",
+1
+]
+],
+"hbo:0436": [
+[
+"eke",
+1
+]
+],
+"hbo:0452": [
+[
+"elija",
+12
+]
+],
+"hbo:0461": [
+[
+"eliëser",
+1
+]
+],
+"hbo:0463": [
+[
+"eliam",
+1
+]
+],
+"hbo:0477": [
+[
+"elischa",
+1
+]
+],
+"hbo:0481a": [
+[
+"boonten",
+1
+]
+],
+"hbo:0485": [
+[
+"bœunde",
+2
+],
+[
+"bœund",
+2
+]
+],
+"hbo:0490": [
+[
+"wíedewieuw",
+1
+]
+],
+"hbo:0505": [
+[
+"dœzende",
+2
+],
+[
+"säkshunderddœzend",
+1
+],
+[
+"twäiuntwintigdœzend",
+1
+],
+[
+"tjoondœzend",
+1
+],
+[
+"eendœzendsogenhunderd",
+1
+],
+[
+"hunderdtachentigdœzend",
+1
+]
+],
+"hbo:0517": [
+[
+"mœur",
+11
+],
+[
+"mœre",
+1
+]
+],
+"hbo:0518": [
+[
+"wan",
+18
+],
+[
+"nit",
+3
+],
+[
+"bute",
+3
+],
+[
+"bloot",
+3
+],
+[
+"of",
+2
+],
+[
+"noa",
+1
+],
+[
+"uurs",
+1
+],
+[
+"as",
+1
+]
+],
+"hbo:0519": [
+[
+"sklovinne",
+7
+]
+],
+"hbo:0520": [
+[
+"äälnen",
+7
+],
+[
+"äälne",
+2
+]
+],
+"hbo:0539": [
+[
+"leeuwe",
+3
+],
+[
+"leeuwde",
+2
+],
+[
+"woar",
+1
+],
+[
+"leeuwd",
+1
+],
+[
+"bistounde",
+1
+]
+],
+"hbo:0553": [
+[
+"stäärker",
+1
+],
+[
+"moudig",
+1
+],
+[
+"gau",
+1
+]
+],
+"hbo:0559": [
+[
+"kwaad",
+258
+],
+[
+"kwieden",
+40
+],
+[
+"kwede",
+20
+],
+[
+"kwädt",
+12
+],
+[
+"ontwoudede",
+7
+],
+[
+"kweden",
+5
+],
+[
+"kweden hiede",
+3
+],
+[
+"kwäd",
+3
+]
+],
+"hbo:0567": [
+[
+"amoriter",
+6
+]
+],
+"hbo:0571": [
+[
+"trjoue",
+3
+],
+[
+"weerhaid",
+3
+]
+],
+"hbo:0572": [
+[
+"säk",
+4
+],
+[
+"säkke",
+1
+]
+],
+"hbo:0575": [
+[
+"loange",
+2
+]
+],
+"hbo:0577": [
+[
+"ach",
+1
+]
+],
+"hbo:0584": [
+[
+"suftjeden",
+1
+]
+],
+"hbo:0587": [
+[
+"wie",
+5
+]
+],
+"hbo:0589": [
+[
+"iek",
+34
+],
+[
+"mie",
+1
+]
+],
+"hbo:0591": [
+[
+"skíepe",
+1
+]
+],
+"hbo:0595": [
+[
+"iek",
+35
+],
+[
+"mie",
+1
+]
+],
+"hbo:0609": [
+[
+"asa",
+4
+]
+],
+"hbo:0615": [
+[
+"gefangene",
+1
+]
+],
+"hbo:0622": [
+[
+"wuud fergoaderd",
+2
+],
+[
+"fergoaderje",
+1
+],
+[
+"wägnœmen",
+1
+],
+[
+"liet fääst sätte",
+1
+],
+[
+"fergoaderd wäide",
+1
+],
+[
+"fergoaderd",
+1
+],
+[
+"lääste",
+1
+],
+[
+"fergoaderden",
+1
+]
+],
+"hbo:0623": [
+[
+"asaf",
+1
+]
+],
+"hbo:0631": [
+[
+"sieten",
+1
+],
+[
+"fääst hoalden",
+1
+],
+[
+"blieuwe",
+1
+],
+[
+"liet fäästbíende",
+1
+],
+[
+"moakede kloor",
+1
+],
+[
+"liet kloor moakje",
+1
+],
+[
+"bœunden",
+1
+]
+],
+"hbo:0637": [
+[
+"weer",
+1
+],
+[
+"wo fœul moor",
+1
+]
+],
+"hbo:0639": [
+[
+"grimmig",
+5
+],
+[
+"grim",
+3
+],
+[
+"noze",
+2
+],
+[
+"ounsicht",
+2
+]
+],
+"hbo:0644a": [
+[
+"bakkere",
+1
+]
+],
+"hbo:0646": [
+[
+"efod",
+1
+]
+],
+"hbo:0653": [
+[
+"tichte",
+1
+]
+],
+"hbo:0657": [
+[
+"man",
+1
+]
+],
+"hbo:0676": [
+[
+"finger",
+1
+]
+],
+"hbo:0680": [
+[
+"hääst moor",
+1
+]
+],
+"hbo:0681": [
+[
+"ieuwenske",
+1
+]
+],
+"hbo:0697": [
+[
+"gäärshuppere",
+5
+]
+],
+"hbo:0702": [
+[
+"fjauer",
+4
+],
+[
+"fjauerhunderd",
+2
+],
+[
+"fjautienste",
+1
+],
+[
+"fjauerhunderdfieftig",
+1
+]
+],
+"hbo:0705": [
+[
+"fjautig",
+12
+],
+[
+"fjautigste",
+1
+]
+],
+"hbo:0713": [
+[
+"purpurklodere",
+1
+]
+],
+"hbo:0727": [
+[
+"bœundäärke",
+5
+],
+[
+"äärke",
+5
+],
+[
+"kiste",
+1
+]
+],
+"hbo:0730": [
+[
+"sedernholt",
+1
+]
+],
+"hbo:0736": [
+[
+"tou",
+1
+]
+],
+"hbo:0748": [
+[
+"loange",
+2
+],
+[
+"líeuwje",
+1
+]
+],
+"hbo:0753": [
+[
+"loangte",
+1
+],
+[
+"loang",
+1
+]
+],
+"hbo:0758": [
+[
+"aram",
+3
+],
+[
+"aramäer",
+2
+]
+],
+"hbo:0761": [
+[
+"aramäer",
+3
+]
+],
+"hbo:0775": [
+[
+"arpachschad",
+2
+]
+],
+"hbo:0776": [
+[
+"lound",
+147
+],
+[
+"äide",
+81
+],
+[
+"dät lound",
+6
+],
+[
+"loundere",
+3
+],
+[
+"gebied",
+1
+],
+[
+"dut",
+1
+]
+],
+"hbo:0779": [
+[
+"ferflouked",
+2
+],
+[
+"ferflouked weze",
+1
+],
+[
+"ferflouke",
+1
+],
+[
+"ferfloukt",
+1
+]
+],
+"hbo:0780": [
+[
+"ararat",
+1
+]
+],
+"hbo:0783": [
+[
+"artaxerxes",
+1
+]
+],
+"hbo:0784": [
+[
+"fjœur",
+17
+],
+[
+"fjœurstíepel",
+2
+]
+],
+"hbo:0801": [
+[
+"offer fjœur",
+1
+]
+],
+"hbo:0802": [
+[
+"wieuw",
+52
+],
+[
+"wieuwe",
+13
+],
+[
+"meenwieuw",
+2
+],
+[
+"amme",
+1
+],
+[
+"wíedewieuw",
+1
+]
+],
+"hbo:0804": [
+[
+"assur",
+4
+]
+],
+"hbo:0817": [
+[
+"skeeldoffer",
+1
+]
+],
+"hbo:0819": [
+[
+"skeeld",
+2
+]
+],
+"hbo:0821": [
+[
+"noachtwacht",
+1
+]
+],
+"hbo:0834": [
+[
+"do",
+16
+],
+[
+"dän",
+14
+],
+[
+"as",
+14
+],
+[
+"dät",
+13
+],
+[
+"wät",
+12
+],
+[
+"die",
+8
+],
+[
+"so as",
+7
+],
+[
+"so",
+6
+]
+],
+"hbo:0836": [
+[
+"ascher",
+2
+]
+],
+"hbo:0842": [
+[
+"aschera",
+2
+]
+],
+"hbo:0853": [
+[
+"mäd",
+3
+],
+[
+"et",
+2
+],
+[
+"him",
+1
+],
+[
+"uur",
+1
+],
+[
+"wo",
+1
+],
+[
+"bruke",
+1
+],
+[
+"juun",
+1
+],
+[
+"heel un aal",
+1
+]
+],
+"hbo:0854": [
+[
+"mäd",
+43
+],
+[
+"bie",
+15
+],
+[
+"fon",
+5
+],
+[
+"tou",
+1
+],
+[
+"middel",
+1
+],
+[
+"juun",
+1
+],
+[
+"truch",
+1
+]
+],
+"hbo:0856": [
+[
+"etbaal",
+1
+]
+],
+"hbo:0859": [
+[
+"du",
+43
+],
+[
+"jie",
+1
+]
+],
+"hbo:0859a": [
+[
+"jie",
+20
+]
+],
+"hbo:0865": [
+[
+"eer",
+1
+]
+],
+"hbo:0871a": [
+[
+"in",
+308
+],
+[
+"ap",
+98
+],
+[
+"mäd",
+66
+],
+[
+"an",
+34
+],
+[
+"truch",
+26
+],
+[
+"uur",
+23
+],
+[
+"as",
+16
+],
+[
+"juun",
+14
+]
+],
+"hbo:0871b": [
+[
+"ätter",
+1
+],
+[
+"in",
+1
+]
+],
+"hbo:0875": [
+[
+"woaterwälle",
+1
+],
+[
+"sood",
+1
+]
+],
+"hbo:0881": [
+[
+"beerot",
+1
+]
+],
+"hbo:0883": [
+[
+"beer lachai roi",
+1
+]
+],
+"hbo:0884": [
+[
+"beerscheba",
+2
+]
+],
+"hbo:0894": [
+[
+"babylon",
+6
+],
+[
+"babel",
+1
+]
+],
+"hbo:0899": [
+[
+"klodere",
+3
+],
+[
+"klood",
+2
+],
+[
+"wäiden",
+1
+],
+[
+"purpurklodere",
+1
+]
+],
+"hbo:0905": [
+[
+"alleen",
+3
+],
+[
+"buten",
+2
+]
+],
+"hbo:0905a": [
+[
+"stangen",
+4
+]
+],
+"hbo:0908": [
+[
+"uuttoacht",
+1
+]
+],
+"hbo:0914": [
+[
+"skedede",
+2
+],
+[
+"skeden",
+2
+],
+[
+"skede",
+1
+]
+],
+"hbo:0922": [
+[
+"loos",
+1
+]
+],
+"hbo:0926": [
+[
+"ferfíerden",
+1
+]
+],
+"hbo:0929": [
+[
+"fäi",
+17
+]
+],
+"hbo:0935": [
+[
+"kemen",
+36
+],
+[
+"koom",
+21
+],
+[
+"kume",
+9
+],
+[
+"broachte",
+6
+],
+[
+"brange",
+6
+],
+[
+"broachten",
+5
+],
+[
+"broacht",
+4
+],
+[
+"gung",
+3
+]
+],
+"hbo:0943": [
+[
+"gunge umetou",
+1
+]
+],
+"hbo:0953": [
+[
+"doabe",
+6
+],
+[
+"häftenze",
+2
+]
+],
+"hbo:0954": [
+[
+"skoomden sik",
+1
+]
+],
+"hbo:0954a": [
+[
+"tied lät",
+1
+]
+],
+"hbo:0957": [
+[
+"bute",
+1
+]
+],
+"hbo:0959": [
+[
+"feroachted",
+3
+],
+[
+"feroachteden",
+1
+]
+],
+"hbo:0961": [
+[
+"rovere",
+1
+]
+],
+"hbo:0974": [
+[
+"prouved wäide",
+2
+]
+],
+"hbo:0977": [
+[
+"uutkädden",
+3
+],
+[
+"kjoze",
+1
+],
+[
+"kjozet",
+1
+],
+[
+"uutkäddene",
+1
+],
+[
+"uutkiese",
+1
+]
+],
+"hbo:0990": [
+[
+"lieuw",
+3
+]
+],
+"hbo:0992": [
+[
+"nööte",
+1
+]
+],
+"hbo:0994": [
+[
+"ach",
+2
+]
+],
+"hbo:0995": [
+[
+"klouk",
+1
+],
+[
+"ferstounde",
+1
+]
+],
+"hbo:0996": [
+[
+"twiske",
+15
+],
+[
+"un",
+15
+],
+[
+"fon",
+5
+]
+],
+"hbo:1004": [
+[
+"hœus",
+63
+],
+[
+"hœze",
+9
+],
+[
+"häftenze",
+4
+],
+[
+"binnen",
+1
+],
+[
+"dät",
+1
+],
+[
+"dät hœus",
+1
+],
+[
+"ätter hœus",
+1
+],
+[
+"plois",
+1
+]
+],
+"hbo:1008": [
+[
+"bet el",
+2
+]
+],
+"hbo:1022": [
+[
+"betlehemiter",
+1
+]
+],
+"hbo:1029": [
+[
+"bet schitta",
+1
+]
+],
+"hbo:1032": [
+[
+"bet horon",
+2
+]
+],
+"hbo:1047": [
+[
+"bet peor",
+1
+]
+],
+"hbo:1058": [
+[
+"huulde",
+5
+],
+[
+"huulden",
+1
+],
+[
+"skreeuwde",
+1
+],
+[
+"kloageden",
+1
+]
+],
+"hbo:1060": [
+[
+"eerstbäddene",
+9
+]
+],
+"hbo:1061": [
+[
+"eerste",
+1
+]
+],
+"hbo:1062": [
+[
+"gjucht eerstbäddene",
+4
+]
+],
+"hbo:1065": [
+[
+"kloage",
+1
+]
+],
+"hbo:1087": [
+[
+"oolde",
+2
+]
+],
+"hbo:1101": [
+[
+"ferbjustere",
+1
+],
+[
+"ferbjusterd",
+1
+]
+],
+"hbo:1104": [
+[
+"fersleken",
+2
+]
+],
+"hbo:1115": [
+[
+"nit",
+2
+],
+[
+"as",
+1
+]
+],
+"hbo:1116": [
+[
+"hoogploatse",
+1
+]
+],
+"hbo:1121": [
+[
+"sœne",
+105
+],
+[
+"sœun",
+74
+],
+[
+"bäidene",
+9
+],
+[
+"oold",
+9
+],
+[
+"moanskene",
+1
+],
+[
+"waas oold",
+1
+],
+[
+"froamden",
+1
+],
+[
+"do bäidene",
+1
+]
+],
+"hbo:1129": [
+[
+"baude",
+5
+],
+[
+"bauden",
+3
+],
+[
+"bauen",
+3
+],
+[
+"baue",
+2
+],
+[
+"moakede",
+1
+],
+[
+"wollen baue",
+1
+],
+[
+"bäidene kriege",
+1
+],
+[
+"baud",
+1
+]
+],
+"hbo:1143": [
+[
+"kämper",
+1
+]
+],
+"hbo:1144": [
+[
+"benjamin",
+5
+]
+],
+"hbo:1157": [
+[
+"ätter",
+1
+],
+[
+"foar",
+1
+]
+],
+"hbo:1165": [
+[
+"fäi",
+2
+]
+],
+"hbo:1166": [
+[
+"here",
+1
+]
+],
+"hbo:1167": [
+[
+"mon",
+1
+]
+],
+"hbo:1168": [
+[
+"baal",
+10
+]
+],
+"hbo:1189": [
+[
+"baal zefon",
+2
+]
+],
+"hbo:1197": [
+[
+"baande",
+1
+],
+[
+"ferbaant",
+1
+]
+],
+"hbo:1208": [
+[
+"bifäästiged",
+1
+]
+],
+"hbo:1215": [
+[
+"hälpt",
+1
+]
+],
+"hbo:1219b": [
+[
+"uunmœgelk",
+1
+]
+],
+"hbo:1234": [
+[
+"moakede kloor",
+1
+],
+[
+"deel",
+1
+],
+[
+"deelde",
+1
+],
+[
+"kuut",
+1
+]
+],
+"hbo:1237": [
+[
+"dääl",
+1
+],
+[
+"delere",
+1
+]
+],
+"hbo:1240": [
+[
+"ätterfräigjen",
+1
+]
+],
+"hbo:1241": [
+[
+"fäi",
+3
+],
+[
+"kíe",
+1
+]
+],
+"hbo:1242": [
+[
+"mäiden",
+13
+],
+[
+"smäidens",
+3
+],
+[
+"mäidenrood",
+1
+]
+],
+"hbo:1245": [
+[
+"fersoachte",
+1
+],
+[
+"biddede",
+1
+]
+],
+"hbo:1250": [
+[
+"koardel",
+2
+]
+],
+"hbo:1254": [
+[
+"moakede",
+4
+],
+[
+"moaked hiede",
+1
+],
+[
+"moaked häbe",
+1
+],
+[
+"däin",
+1
+]
+],
+"hbo:1259": [
+[
+"hail",
+8
+],
+[
+"hailstene",
+1
+]
+],
+"hbo:1262": [
+[
+"eet",
+1
+]
+],
+"hbo:1272": [
+[
+"fluchtede wäg",
+1
+],
+[
+"fluchte",
+1
+],
+[
+"fluchtede",
+1
+],
+[
+"fluchted",
+1
+]
+],
+"hbo:1277": [
+[
+"fatte",
+2
+]
+],
+"hbo:1280": [
+[
+"raile",
+1
+]
+],
+"hbo:1285": [
+[
+"bœund",
+35
+],
+[
+"bœundäärke",
+4
+]
+],
+"hbo:1288": [
+[
+"sainde",
+10
+],
+[
+"wol saine",
+4
+],
+[
+"saind",
+3
+],
+[
+"skällen saind wäide",
+2
+],
+[
+"gepriezed",
+2
+],
+[
+"saine",
+2
+],
+[
+"sainje",
+2
+],
+[
+"die saine",
+1
+]
+],
+"hbo:1293": [
+[
+"sainenge",
+9
+],
+[
+"jääfte",
+1
+]
+],
+"hbo:1300": [
+[
+"loaie",
+1
+]
+],
+"hbo:1310": [
+[
+"kooked",
+1
+]
+],
+"hbo:1311": [
+[
+"kooked",
+1
+]
+],
+"hbo:1320": [
+[
+"flaask",
+25
+],
+[
+"dät flaask",
+1
+],
+[
+"swäkke",
+1
+]
+],
+"hbo:1322": [
+[
+"smoad",
+1
+]
+],
+"hbo:1323": [
+[
+"dochter",
+13
+],
+[
+"dochtere",
+5
+],
+[
+"dochter wieuw",
+1
+]
+],
+"hbo:1328": [
+[
+"betuel",
+3
+]
+],
+"hbo:1339": [
+[
+"batseba",
+1
+]
+],
+"hbo:1342": [
+[
+"hoog ferhoged",
+2
+]
+],
+"hbo:1363": [
+[
+"groot",
+1
+]
+],
+"hbo:1366": [
+[
+"gebied",
+2
+]
+],
+"hbo:1368": [
+[
+"stäärke",
+1
+],
+[
+"hälden",
+1
+],
+[
+"häld",
+1
+],
+[
+"held",
+1
+],
+[
+"mächtige",
+1
+]
+],
+"hbo:1369": [
+[
+"uurwinnenge",
+1
+]
+],
+"hbo:1375": [
+[
+"bíeker",
+2
+]
+],
+"hbo:1376": [
+[
+"here",
+1
+]
+],
+"hbo:1377": [
+[
+"keningsmœur",
+1
+]
+],
+"hbo:1391": [
+[
+"gibeon",
+7
+]
+],
+"hbo:1396": [
+[
+"stuud",
+1
+]
+],
+"hbo:1397": [
+[
+"monljude",
+1
+]
+],
+"hbo:1404": [
+[
+"frouwe",
+2
+],
+[
+"wieuw here",
+1
+]
+],
+"hbo:1406": [
+[
+"täk",
+3
+]
+],
+"hbo:1413a": [
+[
+"sneden",
+1
+]
+],
+"hbo:1415": [
+[
+"kaanten",
+1
+]
+],
+"hbo:1416": [
+[
+"rovere",
+5
+]
+],
+"hbo:1419": [
+[
+"grote",
+14
+],
+[
+"groot",
+7
+],
+[
+"ooldste",
+2
+],
+[
+"luud",
+2
+],
+[
+"lude",
+2
+],
+[
+"sukke grote",
+1
+],
+[
+"gratter",
+1
+],
+[
+"groten",
+1
+]
+],
+"hbo:1423": [
+[
+"junge",
+1
+]
+],
+"hbo:1431": [
+[
+"groot wuden",
+3
+],
+[
+"wuuks ap",
+2
+],
+[
+"groot moakje",
+1
+],
+[
+"moor",
+1
+],
+[
+"groot",
+1
+]
+],
+"hbo:1433": [
+[
+"grote",
+1
+]
+],
+"hbo:1439": [
+[
+"gideon",
+13
+]
+],
+"hbo:1470": [
+[
+"gosan",
+1
+]
+],
+"hbo:1471": [
+[
+"foulk",
+12
+],
+[
+"foulkere",
+12
+],
+[
+"hedenske",
+1
+]
+],
+"hbo:1478": [
+[
+"stoorf",
+2
+],
+[
+"skäl stíerve",
+1
+]
+],
+"hbo:1481": [
+[
+"froamde woont",
+1
+]
+],
+"hbo:1492": [
+[
+"fäl",
+2
+]
+],
+"hbo:1512": [
+[
+"buuk",
+1
+]
+],
+"hbo:1516": [
+[
+"dääl",
+1
+]
+],
+"hbo:1537": [
+[
+"gilgal",
+4
+]
+],
+"hbo:1538": [
+[
+"älk kop",
+1
+]
+],
+"hbo:1540": [
+[
+"fíerde wai",
+2
+],
+[
+"bikoand",
+1
+]
+],
+"hbo:1544": [
+[
+"ougode",
+1
+]
+],
+"hbo:1548": [
+[
+"liet ouskere",
+1
+]
+],
+"hbo:1551": [
+[
+"galiläa",
+1
+]
+],
+"hbo:1555": [
+[
+"goliat",
+1
+]
+],
+"hbo:1558": [
+[
+"uum wille",
+1
+]
+],
+"hbo:1568": [
+[
+"gilead",
+4
+]
+],
+"hbo:1571": [
+[
+"ook",
+28
+],
+[
+"un",
+5
+],
+[
+"bleeuw",
+1
+],
+[
+"jee",
+1
+],
+[
+"jäärsene",
+1
+],
+[
+"weerhaftig",
+1
+],
+[
+"al",
+1
+],
+[
+"eer",
+1
+]
+],
+"hbo:1573": [
+[
+"rait",
+1
+]
+],
+"hbo:1580": [
+[
+"wuud nœmen",
+1
+],
+[
+"nœmen wuud",
+1
+]
+],
+"hbo:1581": [
+[
+"kamele",
+5
+]
+],
+"hbo:1588": [
+[
+"tuun",
+11
+]
+],
+"hbo:1589": [
+[
+"stele",
+1
+]
+],
+"hbo:1613": [
+[
+"goferholt",
+1
+]
+],
+"hbo:1616": [
+[
+"froamde",
+2
+]
+],
+"hbo:1622": [
+[
+"girgaschiter",
+1
+]
+],
+"hbo:1644": [
+[
+"ferdreeuw",
+1
+],
+[
+"ferstat",
+1
+],
+[
+"drieuwe",
+1
+],
+[
+"wai drieuwe",
+1
+]
+],
+"hbo:1648": [
+[
+"gerschom",
+1
+]
+],
+"hbo:1653": [
+[
+"rien",
+2
+]
+],
+"hbo:1657": [
+[
+"goschen",
+3
+]
+],
+"hbo:1660": [
+[
+"wienprässe",
+1
+]
+],
+"hbo:1661": [
+[
+"gat",
+1
+]
+],
+"hbo:1681": [
+[
+"kwood biskeed",
+1
+]
+],
+"hbo:1688a": [
+[
+"debir",
+1
+]
+],
+"hbo:1692": [
+[
+"bíende",
+1
+],
+[
+"ferfoulgeden hädde",
+1
+]
+],
+"hbo:1696": [
+[
+"boalde",
+16
+],
+[
+"kweden",
+14
+],
+[
+"boald",
+6
+],
+[
+"balen",
+3
+],
+[
+"kwäd",
+3
+],
+[
+"ferheten",
+3
+],
+[
+"kweden hiede",
+2
+],
+[
+"kwaad",
+2
+]
+],
+"hbo:1697": [
+[
+"woud",
+28
+],
+[
+"woude",
+21
+],
+[
+"dingere",
+4
+],
+[
+"dät",
+2
+],
+[
+"seke",
+2
+],
+[
+"et",
+1
+],
+[
+"so",
+1
+],
+[
+"dut",
+1
+]
+],
+"hbo:1698": [
+[
+"päst",
+2
+]
+],
+"hbo:1706": [
+[
+"hœnig",
+4
+]
+],
+"hbo:1710": [
+[
+"fiske",
+2
+]
+],
+"hbo:1715": [
+[
+"koardel",
+1
+]
+],
+"hbo:1732": [
+[
+"david",
+37
+],
+[
+"davids",
+3
+]
+],
+"hbo:1755": [
+[
+"lid",
+5
+],
+[
+"tieden",
+1
+],
+[
+"lid lid",
+1
+]
+],
+"hbo:1766": [
+[
+"kwälden",
+1
+]
+],
+"hbo:1767": [
+[
+"fœul",
+1
+]
+],
+"hbo:1785": [
+[
+"mœre",
+1
+]
+],
+"hbo:1792": [
+[
+"ferbriezeld",
+1
+],
+[
+"ferbriezeljen",
+1
+]
+],
+"hbo:1800": [
+[
+"eeländige",
+1
+]
+],
+"hbo:1818": [
+[
+"bloud",
+10
+]
+],
+"hbo:1823": [
+[
+"oubíelde",
+1
+]
+],
+"hbo:1826": [
+[
+"stound stil",
+1
+],
+[
+"stuud stil",
+1
+]
+],
+"hbo:1826a": [
+[
+"stil",
+1
+]
+],
+"hbo:1834": [
+[
+"fon damaskus",
+1
+]
+],
+"hbo:1835": [
+[
+"dan",
+3
+]
+],
+"hbo:1847": [
+[
+"kannenge",
+2
+]
+],
+"hbo:1847b": [
+[
+"kannenge",
+1
+]
+],
+"hbo:1851": [
+[
+"swäkke",
+3
+],
+[
+"fien",
+2
+]
+],
+"hbo:1854": [
+[
+"stoaf",
+1
+]
+],
+"hbo:1856": [
+[
+"stiet truch",
+1
+],
+[
+"truchstiete",
+1
+]
+],
+"hbo:1863": [
+[
+"tíesele",
+1
+]
+],
+"hbo:1870": [
+[
+"wai",
+15
+],
+[
+"wege",
+5
+],
+[
+"wíed",
+1
+],
+[
+"loken",
+1
+],
+[
+"loang",
+1
+],
+[
+"raize",
+1
+],
+[
+"sträite",
+1
+]
+],
+"hbo:1875": [
+[
+"fräigjen",
+1
+],
+[
+"fräigede",
+1
+],
+[
+"säiken",
+1
+]
+],
+"hbo:1876": [
+[
+"skäl apwoakse läite",
+1
+]
+],
+"hbo:1877": [
+[
+"gräinte",
+1
+]
+],
+"hbo:1882": [
+[
+"wätte",
+1
+]
+],
+"hbo:1886": [
+[
+"dotan",
+2
+]
+],
+"hbo:1886a": [
+[
+"dät",
+253
+],
+[
+"ju",
+204
+],
+[
+"dän",
+141
+],
+[
+"do",
+121
+],
+[
+"die",
+44
+],
+[
+"dut",
+28
+],
+[
+"dusse",
+28
+],
+[
+"dälig",
+21
+]
+],
+"hbo:1886b": [
+[
+"of",
+7
+],
+[
+"is",
+1
+],
+[
+"dan",
+1
+]
+],
+"hbo:1886c": [
+[
+"ätter",
+13
+],
+[
+"ätter wai",
+7
+],
+[
+"in",
+6
+],
+[
+"ap",
+6
+],
+[
+"in oun",
+2
+],
+[
+"fout",
+1
+],
+[
+"uumhoog",
+1
+],
+[
+"deer",
+1
+]
+],
+"hbo:1886d": [
+[
+"hiere",
+45
+],
+[
+"hier",
+41
+],
+[
+"et",
+15
+],
+[
+"sien",
+11
+],
+[
+"him",
+4
+],
+[
+"ju",
+4
+],
+[
+"deer",
+4
+],
+[
+"ze",
+3
+]
+],
+"hbo:1886j": [
+[
+"et",
+1
+],
+[
+"andeel",
+1
+]
+],
+"hbo:1904": [
+[
+"hagar",
+10
+]
+],
+"hbo:1930a": [
+[
+"him",
+44
+],
+[
+"sien",
+11
+],
+[
+"et",
+5
+],
+[
+"hiere",
+2
+],
+[
+"hier",
+1
+],
+[
+"ze",
+1
+],
+[
+"deeruut",
+1
+],
+[
+"deeran",
+1
+]
+],
+"hbo:1931": [
+[
+"hie",
+36
+],
+[
+"dät",
+6
+],
+[
+"et",
+4
+],
+[
+"jo",
+4
+],
+[
+"glieke",
+2
+],
+[
+"die",
+2
+],
+[
+"fon",
+1
+],
+[
+"jusälge",
+1
+]
+],
+"hbo:1931a": [
+[
+"ju",
+5
+],
+[
+"et",
+3
+],
+[
+"dät",
+3
+],
+[
+"is",
+1
+],
+[
+"wier",
+1
+]
+],
+"hbo:1933a": [
+[
+"wäs",
+1
+]
+],
+"hbo:1944": [
+[
+"hoham",
+1
+]
+],
+"hbo:1954": [
+[
+"hosea",
+1
+]
+],
+"hbo:1958b": [
+[
+"sien",
+1
+]
+],
+"hbo:1961": [
+[
+"waas",
+35
+],
+[
+"geskaag",
+22
+],
+[
+"wuud",
+21
+],
+[
+"weze",
+12
+],
+[
+"skäl weze",
+8
+],
+[
+"wieren",
+6
+],
+[
+"koom",
+6
+],
+[
+"skällen weze",
+5
+]
+],
+"hbo:1964": [
+[
+"tämpel",
+1
+]
+],
+"hbo:1980": [
+[
+"geen",
+16
+],
+[
+"gunge",
+15
+],
+[
+"genen",
+11
+],
+[
+"gung",
+10
+],
+[
+"gunget",
+5
+],
+[
+"gungen",
+4
+],
+[
+"geen deerwai",
+3
+],
+[
+"wonderje",
+2
+]
+],
+"hbo:1984a": [
+[
+"loovjen",
+3
+]
+],
+"hbo:1988": [
+[
+"tichter",
+1
+],
+[
+"hierhäär",
+1
+]
+],
+"hbo:1992": [
+[
+"jo",
+15
+],
+[
+"wieren",
+1
+],
+[
+"dusse",
+1
+]
+],
+"hbo:1995": [
+[
+"fœul",
+2
+],
+[
+"bruuzjen",
+1
+],
+[
+"foulk",
+1
+]
+],
+"hbo:2000": [
+[
+"ferbjusterde",
+1
+]
+],
+"hbo:2004": [
+[
+"him",
+2
+]
+],
+"hbo:2005": [
+[
+"sjo",
+4
+],
+[
+"wan",
+1
+]
+],
+"hbo:2007": [
+[
+"sukke",
+1
+],
+[
+"do",
+1
+]
+],
+"hbo:2008": [
+[
+"hierhäär",
+4
+],
+[
+"nu",
+1
+]
+],
+"hbo:2009": [
+[
+"sjo",
+54
+],
+[
+"hier bän",
+6
+],
+[
+"hier",
+1
+],
+[
+"lai deer",
+1
+],
+[
+"nu",
+1
+],
+[
+"sjooët",
+1
+]
+],
+"hbo:2013": [
+[
+"bitruuide",
+1
+]
+],
+"hbo:2015": [
+[
+"kíerde",
+1
+],
+[
+"wuud",
+1
+],
+[
+"bisonnen",
+1
+],
+[
+"walterde",
+1
+],
+[
+"kíerde uum",
+1
+]
+],
+"hbo:2022": [
+[
+"bíerig",
+18
+],
+[
+"gebíerige",
+4
+],
+[
+"bíerige",
+3
+],
+[
+"hachten",
+1
+]
+],
+"hbo:2026": [
+[
+"doodje",
+3
+],
+[
+"umetoubrangen",
+1
+],
+[
+"doodsloain",
+1
+],
+[
+"umebroacht",
+1
+]
+],
+"hbo:2029": [
+[
+"undfäng",
+6
+],
+[
+"undfangen hiede",
+1
+],
+[
+"undfangen häd",
+1
+]
+],
+"hbo:2030": [
+[
+"ferwachtje bäiden",
+1
+]
+],
+"hbo:2032": [
+[
+"bere",
+1
+]
+],
+"hbo:2048": [
+[
+"spottede",
+1
+]
+],
+"hbo:2050b": [
+[
+"un",
+746
+],
+[
+"do",
+77
+],
+[
+"man",
+59
+],
+[
+"so",
+21
+],
+[
+"dan",
+10
+],
+[
+"as",
+6
+],
+[
+"fon",
+4
+],
+[
+"dät",
+3
+]
+],
+"hbo:2050c": [
+[
+"sien",
+277
+],
+[
+"him",
+204
+],
+[
+"sin",
+52
+],
+[
+"hie",
+26
+],
+[
+"hiere",
+18
+],
+[
+"et",
+13
+],
+[
+"sik",
+6
+],
+[
+"hier",
+5
+]
+],
+"hbo:2050d": [
+[
+"un",
+2
+]
+],
+"hbo:2063": [
+[
+"dut",
+13
+],
+[
+"dät",
+8
+],
+[
+"dusse",
+7
+],
+[
+"ju",
+1
+],
+[
+"deer",
+1
+],
+[
+"uur",
+1
+],
+[
+"hiere",
+1
+],
+[
+"deeran",
+1
+]
+],
+"hbo:2074": [
+[
+"sebulon",
+2
+]
+],
+"hbo:2076": [
+[
+"offerje",
+1
+],
+[
+"offere wai roat",
+1
+]
+],
+"hbo:2077": [
+[
+"offer",
+1
+],
+[
+"tonkoffer",
+1
+]
+],
+"hbo:2088": [
+[
+"dut",
+21
+],
+[
+"dusse",
+17
+],
+[
+"dät",
+8
+],
+[
+"hier",
+7
+],
+[
+"dälig",
+5
+],
+[
+"jusälge",
+3
+],
+[
+"die",
+3
+],
+[
+"dan",
+2
+]
+],
+"hbo:2091": [
+[
+"gouldene",
+6
+],
+[
+"gould",
+3
+]
+],
+"hbo:2100": [
+[
+"fljote",
+3
+]
+],
+"hbo:2108": [
+[
+"bute",
+2
+]
+],
+"hbo:2115": [
+[
+"prässede uut",
+1
+]
+],
+"hbo:2132": [
+[
+"ouljeboom",
+1
+]
+],
+"hbo:2142": [
+[
+"toanke",
+4
+],
+[
+"toachte",
+3
+],
+[
+"wol toanke",
+1
+],
+[
+"toanken",
+1
+],
+[
+"toacht",
+1
+],
+[
+"toanket",
+1
+]
+],
+"hbo:2143": [
+[
+"toanke",
+1
+]
+],
+"hbo:2145": [
+[
+"mon",
+4
+],
+[
+"monljude",
+1
+],
+[
+"bulle",
+1
+]
+],
+"hbo:2161": [
+[
+"foarnœmen",
+1
+]
+],
+"hbo:2173": [
+[
+"bääste",
+1
+]
+],
+"hbo:2176": [
+[
+"läid",
+1
+]
+],
+"hbo:2180": [
+[
+"stäit",
+1
+]
+],
+"hbo:2181": [
+[
+"dríeuwen hœurdum",
+1
+],
+[
+"dreeuw hœurdum",
+1
+]
+],
+"hbo:2184": [
+[
+"uuntrjoue",
+1
+]
+],
+"hbo:2185": [
+[
+"meenwieuw",
+2
+]
+],
+"hbo:2188": [
+[
+"sweet",
+1
+]
+],
+"hbo:2199": [
+[
+"skreeuwden",
+1
+],
+[
+"kemen roup",
+1
+]
+],
+"hbo:2203": [
+[
+"pik",
+1
+]
+],
+"hbo:2204": [
+[
+"oold",
+2
+],
+[
+"oold wuden",
+2
+]
+],
+"hbo:2205": [
+[
+"ooldste",
+8
+],
+[
+"oold",
+2
+],
+[
+"oolde",
+1
+]
+],
+"hbo:2208": [
+[
+"oolde",
+2
+]
+],
+"hbo:2209": [
+[
+"oold",
+1
+]
+],
+"hbo:2219": [
+[
+"ferstraude",
+1
+]
+],
+"hbo:2232": [
+[
+"drege",
+1
+],
+[
+"säided",
+1
+]
+],
+"hbo:2233": [
+[
+"ätterkumere",
+20
+],
+[
+"ätterkumer",
+4
+],
+[
+"säid",
+3
+]
+],
+"hbo:2236": [
+[
+"smeet",
+1
+],
+[
+"bisproangde",
+1
+],
+[
+"bisproange",
+1
+]
+],
+"hbo:2239": [
+[
+"spanne",
+1
+]
+],
+"hbo:2244": [
+[
+"ferstoppeden sik",
+1
+],
+[
+"ferstoppede mie",
+1
+]
+],
+"hbo:2249": [
+[
+"habor",
+1
+]
+],
+"hbo:2250": [
+[
+"wœunden",
+1
+]
+],
+"hbo:2251": [
+[
+"täärskede",
+1
+]
+],
+"hbo:2256": [
+[
+"taue",
+1
+]
+],
+"hbo:2263": [
+[
+"uumfoatede",
+1
+]
+],
+"hbo:2275": [
+[
+"hebron",
+6
+]
+],
+"hbo:2280": [
+[
+"sadelde",
+1
+]
+],
+"hbo:2282": [
+[
+"hoogtied",
+2
+]
+],
+"hbo:2287": [
+[
+"hoogtied fíerje",
+1
+]
+],
+"hbo:2290a": [
+[
+"gjomen",
+1
+]
+],
+"hbo:2296": [
+[
+"hepen",
+1
+]
+],
+"hbo:2308": [
+[
+"heelden ap",
+1
+],
+[
+"moor",
+1
+],
+[
+"läit free",
+1
+]
+],
+"hbo:2310": [
+[
+"ferläiten",
+1
+]
+],
+"hbo:2315": [
+[
+"komer",
+1
+]
+],
+"hbo:2319": [
+[
+"uur",
+1
+],
+[
+"näien",
+1
+]
+],
+"hbo:2320": [
+[
+"mound",
+19
+],
+[
+"dai",
+1
+]
+],
+"hbo:2332": [
+[
+"eva",
+1
+]
+],
+"hbo:2340": [
+[
+"hewiter",
+2
+]
+],
+"hbo:2342a": [
+[
+"ferwuunded",
+1
+]
+],
+"hbo:2344": [
+[
+"sound",
+3
+]
+],
+"hbo:2346": [
+[
+"mœre",
+3
+]
+],
+"hbo:2351": [
+[
+"buten",
+3
+],
+[
+"fout",
+1
+]
+],
+"hbo:2388": [
+[
+"stäärk",
+3
+],
+[
+"hoolde fääst",
+1
+],
+[
+"waas groot",
+1
+],
+[
+"pakkede",
+1
+],
+[
+"ferhädje",
+1
+],
+[
+"hoolden",
+1
+],
+[
+"wuud meester",
+1
+],
+[
+"noom",
+1
+]
+],
+"hbo:2389": [
+[
+"stäärke",
+3
+],
+[
+"luud",
+1
+],
+[
+"stäärk",
+1
+],
+[
+"stäärker",
+1
+],
+[
+"swíede groot",
+1
+]
+],
+"hbo:2390": [
+[
+"al luder",
+1
+]
+],
+"hbo:2392": [
+[
+"stäärke",
+1
+]
+],
+"hbo:2398": [
+[
+"sändiged",
+3
+],
+[
+"däin",
+1
+],
+[
+"fersändiged",
+1
+],
+[
+"broacht",
+1
+]
+],
+"hbo:2399": [
+[
+"sänden",
+1
+]
+],
+"hbo:2401": [
+[
+"sände",
+2
+]
+],
+"hbo:2403": [
+[
+"sände",
+4
+],
+[
+"sänden",
+2
+]
+],
+"hbo:2406": [
+[
+"wete",
+1
+]
+],
+"hbo:2416": [
+[
+"líeuwend",
+13
+],
+[
+"líeuwet",
+3
+],
+[
+"woar líeuwet",
+1
+],
+[
+"líeuwje",
+1
+],
+[
+"weer líeuwje",
+1
+]
+],
+"hbo:2416a": [
+[
+"líeuwendige",
+8
+],
+[
+"líeuwet",
+4
+],
+[
+"líeuwendig",
+2
+],
+[
+"líeuwest",
+1
+]
+],
+"hbo:2416c": [
+[
+"díerte",
+8
+],
+[
+"wíelde díerte",
+2
+]
+],
+"hbo:2421": [
+[
+"líeuwe",
+3
+],
+[
+"líeuwest",
+2
+],
+[
+"líeuwend hoolden",
+1
+],
+[
+"líeuwje",
+1
+],
+[
+"líeuwed häd",
+1
+],
+[
+"líeuwendig",
+1
+],
+[
+"wier líeuwendig",
+1
+]
+],
+"hbo:2428": [
+[
+"heer",
+3
+],
+[
+"stäärke",
+2
+],
+[
+"hälden",
+1
+],
+[
+"mächtigen",
+1
+]
+],
+"hbo:2436": [
+[
+"äärme",
+1
+]
+],
+"hbo:2449": [
+[
+"lœrig weze",
+1
+]
+],
+"hbo:2450": [
+[
+"wieze",
+1
+],
+[
+"wies",
+1
+],
+[
+"klouk",
+1
+]
+],
+"hbo:2461": [
+[
+"moalk",
+3
+]
+],
+"hbo:2470": [
+[
+"kroank moakjen",
+1
+]
+],
+"hbo:2472": [
+[
+"droom",
+15
+],
+[
+"drome",
+7
+]
+],
+"hbo:2474": [
+[
+"finster",
+1
+]
+],
+"hbo:2476": [
+[
+"sloain",
+1
+]
+],
+"hbo:2477": [
+[
+"halach",
+1
+]
+],
+"hbo:2483": [
+[
+"kroankhaid",
+1
+]
+],
+"hbo:2490": [
+[
+"bigonnen",
+2
+],
+[
+"bigin",
+1
+]
+],
+"hbo:2490a": [
+[
+"truchsteten",
+1
+]
+],
+"hbo:2491": [
+[
+"doodsloain",
+1
+]
+],
+"hbo:2492a": [
+[
+"hiede",
+6
+],
+[
+"hiede droom",
+1
+],
+[
+"hieden",
+1
+],
+[
+"häd",
+1
+]
+],
+"hbo:2498": [
+[
+"look oun",
+1
+]
+],
+"hbo:2502a": [
+[
+"suldoaten",
+1
+]
+],
+"hbo:2504": [
+[
+"lieuw",
+1
+]
+],
+"hbo:2506": [
+[
+"deel",
+1
+]
+],
+"hbo:2513a": [
+[
+"bloote",
+1
+]
+],
+"hbo:2526": [
+[
+"ham",
+3
+]
+],
+"hbo:2527": [
+[
+"hatte",
+1
+]
+],
+"hbo:2530": [
+[
+"bijeerje",
+2
+],
+[
+"flug",
+1
+],
+[
+"bijeerjen",
+1
+]
+],
+"hbo:2530a": [
+[
+"bääste",
+1
+]
+],
+"hbo:2534": [
+[
+"grim",
+1
+]
+],
+"hbo:2543": [
+[
+"ezel",
+5
+],
+[
+"ezele",
+1
+]
+],
+"hbo:2549": [
+[
+"fiefde",
+2
+]
+],
+"hbo:2550": [
+[
+"hiede meelieden",
+1
+],
+[
+"hie meelieden",
+1
+]
+],
+"hbo:2555": [
+[
+"weelddäid",
+2
+],
+[
+"uungjucht",
+1
+]
+],
+"hbo:2557": [
+[
+"sœurdee",
+1
+]
+],
+"hbo:2560b": [
+[
+"moakede ticht",
+1
+]
+],
+"hbo:2563b": [
+[
+"leem",
+1
+]
+],
+"hbo:2564": [
+[
+"leem",
+1
+]
+],
+"hbo:2568": [
+[
+"fieuw",
+4
+],
+[
+"fieftien",
+1
+],
+[
+"fieuwtienste",
+1
+],
+[
+"fieftienste",
+1
+],
+[
+"fieuwuntwintigste",
+1
+]
+],
+"hbo:2571": [
+[
+"wäipene",
+1
+]
+],
+"hbo:2572": [
+[
+"fieuwtig",
+1
+],
+[
+"fieftig",
+1
+],
+[
+"fjauerhunderdfieftig",
+1
+],
+[
+"twäiunfieftig",
+1
+]
+],
+"hbo:2573": [
+[
+"säk",
+3
+]
+],
+"hbo:2574": [
+[
+"hamat",
+1
+]
+],
+"hbo:2580": [
+[
+"näide",
+5
+],
+[
+"gunst",
+2
+]
+],
+"hbo:2583": [
+[
+"legerden",
+7
+],
+[
+"legerje",
+2
+],
+[
+"sloot ien",
+1
+]
+],
+"hbo:2590": [
+[
+"soolvede",
+1
+]
+],
+"hbo:2595": [
+[
+"speer",
+2
+]
+],
+"hbo:2603": [
+[
+"häd näide roat",
+1
+],
+[
+"näidig",
+1
+],
+[
+"meelieden häbe",
+1
+]
+],
+"hbo:2617": [
+[
+"goudigaid",
+4
+]
+],
+"hbo:2637": [
+[
+"wuud litjer",
+1
+],
+[
+"ferdrugje",
+1
+],
+[
+"ferdrugede",
+1
+]
+],
+"hbo:2649": [
+[
+"gau",
+1
+]
+],
+"hbo:2654": [
+[
+"wan bihoagje",
+1
+],
+[
+"wille",
+1
+]
+],
+"hbo:2656": [
+[
+"wol",
+1
+]
+],
+"hbo:2658": [
+[
+"antouskaujen",
+1
+]
+],
+"hbo:2673": [
+[
+"deelde",
+3
+]
+],
+"hbo:2676": [
+[
+"middernoacht",
+1
+]
+],
+"hbo:2677": [
+[
+"middernoacht",
+1
+],
+[
+"midde",
+1
+]
+],
+"hbo:2689": [
+[
+"bazunen",
+1
+]
+],
+"hbo:2691": [
+[
+"hoaf",
+1
+]
+],
+"hbo:2706": [
+[
+"wätte",
+2
+],
+[
+"gebod",
+1
+],
+[
+"wätten",
+1
+]
+],
+"hbo:2708": [
+[
+"wätten",
+3
+],
+[
+"bruuk",
+2
+]
+],
+"hbo:2717": [
+[
+"druug wuden",
+1
+],
+[
+"druug",
+1
+]
+],
+"hbo:2719": [
+[
+"swäid",
+16
+],
+[
+"swäide",
+1
+]
+],
+"hbo:2722": [
+[
+"horeb",
+2
+]
+],
+"hbo:2724": [
+[
+"druug lound",
+3
+],
+[
+"druge lound",
+1
+]
+],
+"hbo:2729": [
+[
+"bíeuwede",
+2
+],
+[
+"wieren skrik",
+1
+]
+],
+"hbo:2730": [
+[
+"bíeuwjen",
+1
+]
+],
+"hbo:2734": [
+[
+"wuud",
+3
+],
+[
+"grimmig",
+3
+],
+[
+"wuud grimmig",
+1
+],
+[
+"baande",
+1
+]
+],
+"hbo:2747": [
+[
+"griffel",
+1
+]
+],
+"hbo:2748": [
+[
+"toverdere",
+4
+]
+],
+"hbo:2750": [
+[
+"grote",
+1
+]
+],
+"hbo:2758": [
+[
+"ploug",
+1
+]
+],
+"hbo:2763": [
+[
+"fernäile",
+1
+],
+[
+"fernäilde",
+1
+]
+],
+"hbo:2771a": [
+[
+"haran",
+3
+]
+],
+"hbo:2778": [
+[
+"smoaded",
+1
+]
+],
+"hbo:2779": [
+[
+"winter",
+1
+]
+],
+"hbo:2781": [
+[
+"smoad",
+1
+]
+],
+"hbo:2790a": [
+[
+"stil weze",
+1
+]
+],
+"hbo:2791": [
+[
+"stilken",
+1
+]
+],
+"hbo:2803": [
+[
+"wuud anrekend",
+1
+],
+[
+"hielten",
+1
+]
+],
+"hbo:2820": [
+[
+"spoard hääst",
+2
+]
+],
+"hbo:2821": [
+[
+"swot",
+1
+]
+],
+"hbo:2822": [
+[
+"tjuustergaid",
+8
+],
+[
+"tjuusterg",
+1
+]
+],
+"hbo:2850": [
+[
+"hetiter",
+5
+]
+],
+"hbo:2859a": [
+[
+"swiegerfoar",
+1
+]
+],
+"hbo:2865": [
+[
+"moudloos",
+1
+]
+],
+"hbo:2876": [
+[
+"wacht",
+3
+],
+[
+"postene",
+1
+]
+],
+"hbo:2881": [
+[
+"stippeden",
+2
+],
+[
+"dukede under",
+1
+]
+],
+"hbo:2883": [
+[
+"geen",
+1
+],
+[
+"sakkede",
+1
+]
+],
+"hbo:2885": [
+[
+"ring",
+1
+]
+],
+"hbo:2888": [
+[
+"tabbat",
+1
+]
+],
+"hbo:2889": [
+[
+"raine",
+2
+]
+],
+"hbo:2891": [
+[
+"rain",
+2
+],
+[
+"wäide rain",
+1
+]
+],
+"hbo:2896": [
+[
+"goud",
+18
+],
+[
+"goude",
+4
+],
+[
+"beter",
+3
+],
+[
+"flug",
+2
+],
+[
+"bihoaget",
+1
+],
+[
+"flug bäiden",
+1
+],
+[
+"goudig",
+1
+]
+],
+"hbo:2896b": [
+[
+"goude",
+1
+]
+],
+"hbo:2904": [
+[
+"smeet",
+1
+]
+],
+"hbo:2909": [
+[
+"skjut",
+1
+]
+],
+"hbo:2912": [
+[
+"määlnede",
+1
+]
+],
+"hbo:2916": [
+[
+"mudde",
+2
+]
+],
+"hbo:2919": [
+[
+"dau",
+4
+]
+],
+"hbo:2932": [
+[
+"uunrainhaid",
+1
+]
+],
+"hbo:2934": [
+[
+"ferstoppede",
+1
+]
+],
+"hbo:2945": [
+[
+"litje bäidene",
+2
+],
+[
+"bäidene",
+1
+]
+],
+"hbo:2962": [
+[
+"eer",
+4
+],
+[
+"noch",
+2
+],
+[
+"noch nit",
+1
+]
+],
+"hbo:2963": [
+[
+"wisse deelríeten",
+1
+]
+],
+"hbo:2965": [
+[
+"frisk",
+1
+]
+],
+"hbo:2967a": [
+[
+"mie",
+97
+],
+[
+"mien",
+80
+],
+[
+"min",
+47
+],
+[
+"iek",
+14
+],
+[
+"here",
+4
+],
+[
+"mie sälven",
+1
+],
+[
+"mien oaine",
+1
+],
+[
+"alleen",
+1
+]
+],
+"hbo:2974": [
+[
+"wiel jädden",
+1
+]
+],
+"hbo:2975": [
+[
+"nil",
+11
+]
+],
+"hbo:2981": [
+[
+"fruchte",
+1
+]
+],
+"hbo:2983": [
+[
+"jebusiter",
+2
+]
+],
+"hbo:3001": [
+[
+"druug wuud",
+1
+],
+[
+"druug",
+1
+]
+],
+"hbo:3004": [
+[
+"druge lound",
+2
+],
+[
+"druug lound",
+2
+]
+],
+"hbo:3027": [
+[
+"hounde",
+86
+],
+[
+"wäl uurs",
+1
+],
+[
+"däid",
+1
+],
+[
+"truch",
+1
+],
+[
+"ferläit",
+1
+],
+[
+"bistämd",
+1
+]
+],
+"hbo:3028": [
+[
+"hounde",
+1
+]
+],
+"hbo:3034": [
+[
+"tonkjen",
+1
+]
+],
+"hbo:3045": [
+[
+"weet",
+8
+],
+[
+"kanne",
+8
+],
+[
+"wiste",
+4
+],
+[
+"wisten",
+2
+],
+[
+"wíeten",
+2
+],
+[
+"koand",
+2
+],
+[
+"koanden",
+1
+],
+[
+"koant",
+1
+]
+],
+"hbo:3050": [
+[
+"here",
+1
+]
+],
+"hbo:3051": [
+[
+"kumet",
+3
+],
+[
+"reke",
+1
+]
+],
+"hbo:3061": [
+[
+"juda",
+1
+]
+],
+"hbo:3063": [
+[
+"juda",
+14
+]
+],
+"hbo:3068": [
+[
+"here",
+344
+],
+[
+"die here",
+1
+],
+[
+"woud here",
+1
+]
+],
+"hbo:3069": [
+[
+"god",
+5
+]
+],
+"hbo:3083": [
+[
+"jonatan",
+1
+]
+],
+"hbo:3091": [
+[
+"josua",
+26
+]
+],
+"hbo:3097": [
+[
+"joab",
+1
+]
+],
+"hbo:3101": [
+[
+"joasch",
+3
+]
+],
+"hbo:3104": [
+[
+"ramshoorn",
+1
+]
+],
+"hbo:3117": [
+[
+"dai",
+50
+],
+[
+"dege",
+41
+],
+[
+"dälig",
+17
+],
+[
+"tied",
+5
+],
+[
+"älke dai",
+3
+],
+[
+"jíere",
+2
+],
+[
+"eerst",
+2
+],
+[
+"loange",
+2
+]
+],
+"hbo:3119": [
+[
+"dai",
+4
+]
+],
+"hbo:3123": [
+[
+"dœve",
+4
+],
+[
+"ju",
+1
+]
+],
+"hbo:3130": [
+[
+"josef",
+59
+]
+],
+"hbo:3162a": [
+[
+"touhope",
+4
+]
+],
+"hbo:3173": [
+[
+"oankelde",
+3
+]
+],
+"hbo:3176": [
+[
+"teeuwde",
+2
+]
+],
+"hbo:3196": [
+[
+"wien",
+1
+],
+[
+"wiensäkke",
+1
+]
+],
+"hbo:3201": [
+[
+"kuden",
+4
+],
+[
+"kuud",
+2
+],
+[
+"koanst",
+1
+],
+[
+"konnen biheerskje",
+1
+],
+[
+"konnen",
+1
+],
+[
+"kon",
+1
+]
+],
+"hbo:3205": [
+[
+"bœur",
+7
+],
+[
+"bädden hiede",
+3
+],
+[
+"bädden wuden",
+2
+],
+[
+"bere",
+2
+],
+[
+"waas foar",
+2
+],
+[
+"skääst bere",
+1
+],
+[
+"hiede bäidene bädden",
+1
+],
+[
+"bäidene kriege",
+1
+]
+],
+"hbo:3206": [
+[
+"bäiden",
+14
+],
+[
+"wäänt",
+2
+],
+[
+"bäidene",
+2
+],
+[
+"junge monljude",
+1
+]
+],
+"hbo:3209": [
+[
+"bädden",
+1
+]
+],
+"hbo:3211": [
+[
+"bädden",
+1
+],
+[
+"ätterkumere",
+1
+]
+],
+"hbo:3213": [
+[
+"huuljet",
+1
+]
+],
+"hbo:3220": [
+[
+"see",
+23
+],
+[
+"seeë",
+2
+],
+[
+"ju",
+2
+],
+[
+"seestround",
+1
+],
+[
+"raitsee",
+1
+]
+],
+"hbo:3225": [
+[
+"gjuchte",
+2
+]
+],
+"hbo:3243": [
+[
+"brust rakt",
+1
+],
+[
+"reke brust",
+1
+],
+[
+"roate brust",
+1
+]
+],
+"hbo:3243a": [
+[
+"amme",
+2
+]
+],
+"hbo:3245": [
+[
+"grœundsleek laid",
+1
+],
+[
+"grœundsleek waas laid",
+1
+]
+],
+"hbo:3246": [
+[
+"bigon",
+1
+]
+],
+"hbo:3254": [
+[
+"wier",
+3
+],
+[
+"wol",
+2
+],
+[
+"noch",
+2
+],
+[
+"koom wierume",
+1
+],
+[
+"skäl reke",
+1
+],
+[
+"gunge",
+1
+],
+[
+"langer",
+1
+],
+[
+"moor läze",
+1
+]
+],
+"hbo:3256": [
+[
+"gieseld",
+1
+],
+[
+"gieselje",
+1
+]
+],
+"hbo:3259": [
+[
+"fergoaderden",
+1
+]
+],
+"hbo:3272": [
+[
+"räidsljude",
+1
+]
+],
+"hbo:3282": [
+[
+"wiel",
+3
+]
+],
+"hbo:3289": [
+[
+"roat",
+1
+],
+[
+"hoolde räid",
+1
+]
+],
+"hbo:3289a": [
+[
+"wunderräidsmon",
+1
+]
+],
+"hbo:3290": [
+[
+"jakob",
+41
+],
+[
+"jakobs",
+3
+]
+],
+"hbo:3303": [
+[
+"flug",
+2
+],
+[
+"flugge",
+2
+]
+],
+"hbo:3309": [
+[
+"jafia",
+1
+]
+],
+"hbo:3312": [
+[
+"jefunne",
+2
+]
+],
+"hbo:3315": [
+[
+"japhet",
+2
+]
+],
+"hbo:3318": [
+[
+"fout broacht",
+4
+],
+[
+"kumt",
+3
+],
+[
+"fout lede",
+3
+],
+[
+"genen fout",
+2
+],
+[
+"koom häär",
+2
+],
+[
+"koom fout",
+2
+],
+[
+"kume",
+2
+],
+[
+"geen uut",
+2
+]
+],
+"hbo:3320": [
+[
+"stuud",
+1
+],
+[
+"stounde fääst",
+1
+],
+[
+"stoalden",
+1
+]
+],
+"hbo:3322": [
+[
+"stoalde",
+1
+]
+],
+"hbo:3327": [
+[
+"isaak",
+33
+],
+[
+"isaaks",
+3
+]
+],
+"hbo:3332": [
+[
+"goot",
+1
+],
+[
+"jotet",
+1
+]
+],
+"hbo:3335": [
+[
+"foarmede",
+1
+],
+[
+"foarmed hiede",
+1
+]
+],
+"hbo:3336": [
+[
+"toachten",
+2
+]
+],
+"hbo:3351": [
+[
+"líeuwendige",
+2
+]
+],
+"hbo:3364": [
+[
+"woak ap",
+1
+],
+[
+"apwoaked",
+1
+]
+],
+"hbo:3372": [
+[
+"freze",
+8
+],
+[
+"freezjet",
+3
+],
+[
+"hiede nood",
+2
+],
+[
+"frezede",
+2
+],
+[
+"frezeden",
+2
+],
+[
+"freezje",
+2
+],
+[
+"frezelk",
+1
+],
+[
+"fereerd",
+1
+]
+],
+"hbo:3373": [
+[
+"freezjest",
+1
+],
+[
+"häbe nood",
+1
+],
+[
+"freze",
+1
+]
+],
+"hbo:3379": [
+[
+"jerobeam",
+4
+]
+],
+"hbo:3381": [
+[
+"koom andeel",
+2
+],
+[
+"andeel broacht",
+2
+],
+[
+"loken andeel",
+2
+],
+[
+"andeelstíegen",
+2
+],
+[
+"andeelkoom",
+2
+],
+[
+"wollen deelgunge",
+1
+],
+[
+"andeel brangen",
+1
+],
+[
+"wol andeelstiege",
+1
+]
+],
+"hbo:3383": [
+[
+"jordan",
+10
+]
+],
+"hbo:3384": [
+[
+"bogeskutten",
+1
+]
+],
+"hbo:3389": [
+[
+"jerusalem",
+15
+]
+],
+"hbo:3390": [
+[
+"jerusalem",
+1
+]
+],
+"hbo:3391": [
+[
+"mounde",
+1
+]
+],
+"hbo:3394": [
+[
+"moune",
+3
+]
+],
+"hbo:3405": [
+[
+"jericho",
+7
+]
+],
+"hbo:3407": [
+[
+"tält",
+1
+]
+],
+"hbo:3409": [
+[
+"hepe",
+1
+]
+],
+"hbo:3412": [
+[
+"jarmut",
+2
+]
+],
+"hbo:3414a": [
+[
+"jeremia",
+4
+]
+],
+"hbo:3418": [
+[
+"gräin",
+1
+]
+],
+"hbo:3423": [
+[
+"oaindum kriegen",
+3
+],
+[
+"skäl äärvníemer weze",
+2
+],
+[
+"äärvníemer",
+1
+],
+[
+"äärvníemer weze",
+1
+],
+[
+"skällen bisätte",
+1
+],
+[
+"ienníeme",
+1
+],
+[
+"fernäile",
+1
+],
+[
+"bisätten",
+1
+]
+],
+"hbo:3426": [
+[
+"hie",
+3
+],
+[
+"häbe",
+2
+],
+[
+"sunt",
+1
+]
+],
+"hbo:3427": [
+[
+"woonje",
+7
+],
+[
+"woonde",
+6
+],
+[
+"woonden",
+5
+],
+[
+"blieuwe",
+3
+],
+[
+"liet woonje",
+3
+],
+[
+"woont",
+3
+],
+[
+"sätte",
+2
+],
+[
+"lieten sik deel",
+1
+]
+],
+"hbo:3444": [
+[
+"heel",
+2
+]
+],
+"hbo:3448": [
+[
+"isai",
+2
+]
+],
+"hbo:3458": [
+[
+"ismael",
+6
+]
+],
+"hbo:3459": [
+[
+"ismaeliter",
+4
+]
+],
+"hbo:3462": [
+[
+"sliep",
+1
+]
+],
+"hbo:3463": [
+[
+"släpt",
+1
+]
+],
+"hbo:3467": [
+[
+"rädde",
+3
+],
+[
+"räddede",
+2
+],
+[
+"rädded",
+2
+],
+[
+"räddeden",
+1
+]
+],
+"hbo:3477": [
+[
+"gjucht",
+1
+]
+],
+"hbo:3477a": [
+[
+"apgjuchte",
+1
+]
+],
+"hbo:3478": [
+[
+"israel",
+170
+],
+[
+"israeliten",
+3
+],
+[
+"israels",
+1
+]
+],
+"hbo:3498": [
+[
+"uurläiten",
+1
+],
+[
+"bleeuw",
+1
+],
+[
+"uurläite",
+1
+],
+[
+"wät uurblift",
+1
+],
+[
+"uurblíeuwen",
+1
+]
+],
+"hbo:3499": [
+[
+"uur",
+1
+],
+[
+"alle uur",
+1
+]
+],
+"hbo:3503": [
+[
+"jitro",
+1
+]
+],
+"hbo:3509a": [
+[
+"as",
+37
+],
+[
+"ätter",
+14
+],
+[
+"so",
+12
+],
+[
+"so as",
+3
+],
+[
+"juust",
+3
+],
+[
+"eerst",
+2
+],
+[
+"uum",
+2
+],
+[
+"tou",
+1
+]
+],
+"hbo:3509b": [
+[
+"dien",
+173
+],
+[
+"die",
+147
+],
+[
+"din",
+33
+],
+[
+"du",
+15
+],
+[
+"jou",
+3
+],
+[
+"dien oaine",
+2
+],
+[
+"bääst du",
+1
+],
+[
+"froamde",
+1
+]
+],
+"hbo:3509c": [
+[
+"dien",
+11
+],
+[
+"die",
+9
+],
+[
+"du",
+1
+]
+],
+"hbo:3509e": [
+[
+"din",
+1
+],
+[
+"dien",
+1
+]
+],
+"hbo:3513": [
+[
+"stäärker wäide",
+1
+],
+[
+"bleeuw stœur",
+1
+],
+[
+"ere",
+1
+],
+[
+"wuud hädde",
+1
+],
+[
+"stœur moaked",
+1
+],
+[
+"eren brange",
+1
+]
+],
+"hbo:3515": [
+[
+"swäkke",
+2
+],
+[
+"grote skoare",
+1
+],
+[
+"stäärk",
+1
+],
+[
+"fœul",
+1
+],
+[
+"tjukke",
+1
+],
+[
+"stœur",
+1
+]
+],
+"hbo:3517": [
+[
+"moite",
+1
+]
+],
+"hbo:3519": [
+[
+"heerdelkaid",
+5
+]
+],
+"hbo:3532": [
+[
+"do skäipe",
+1
+],
+[
+"loumere",
+1
+]
+],
+"hbo:3533": [
+[
+"biheerskjet",
+1
+]
+],
+"hbo:3536": [
+[
+"oaven",
+1
+],
+[
+"smiltougend",
+1
+]
+],
+"hbo:3537": [
+[
+"kruken",
+5
+],
+[
+"kruke",
+4
+]
+],
+"hbo:3541": [
+[
+"so",
+12
+],
+[
+"deerwai",
+1
+],
+[
+"hier",
+1
+],
+[
+"deer",
+1
+],
+[
+"dät",
+1
+]
+],
+"hbo:3543": [
+[
+"swäk",
+1
+]
+],
+"hbo:3548": [
+[
+"priestere",
+9
+],
+[
+"priester",
+4
+]
+],
+"hbo:3556": [
+[
+"stíerne",
+4
+]
+],
+"hbo:3557": [
+[
+"reken",
+1
+]
+],
+"hbo:3559": [
+[
+"fääst",
+2
+],
+[
+"bifäästigje",
+2
+],
+[
+"fääst bistämd",
+1
+],
+[
+"kloor moakje",
+1
+],
+[
+"fääst foarnœmen",
+1
+],
+[
+"bifäästigjen",
+1
+]
+],
+"hbo:3566": [
+[
+"kyrus",
+4
+]
+],
+"hbo:3575a": [
+[
+"kuta",
+1
+]
+],
+"hbo:3581": [
+[
+"macht",
+1
+]
+],
+"hbo:3588": [
+[
+"dan",
+78
+],
+[
+"dät",
+30
+],
+[
+"man",
+12
+],
+[
+"wan",
+7
+],
+[
+"as",
+4
+],
+[
+"wiel",
+3
+],
+[
+"bute",
+3
+],
+[
+"of",
+2
+]
+],
+"hbo:3591": [
+[
+"spjoot",
+1
+]
+],
+"hbo:3595": [
+[
+"kum",
+1
+]
+],
+"hbo:3602": [
+[
+"so",
+1
+]
+],
+"hbo:3605": [
+[
+"alle",
+126
+],
+[
+"hele",
+116
+],
+[
+"alles",
+38
+],
+[
+"aal",
+12
+],
+[
+"al",
+7
+],
+[
+"älke",
+6
+],
+[
+"älk",
+4
+],
+[
+"naan",
+3
+]
+],
+"hbo:3612": [
+[
+"kaleb",
+3
+]
+],
+"hbo:3615": [
+[
+"wuden fuleendiged",
+1
+],
+[
+"fuleendigede",
+1
+],
+[
+"skääst ouslute",
+1
+],
+[
+"alle waas",
+1
+],
+[
+"kloor",
+1
+],
+[
+"skäl fernäile",
+1
+],
+[
+"genen eende",
+1
+],
+[
+"moakede kloor",
+1
+]
+],
+"hbo:3617": [
+[
+"heel aal",
+1
+]
+],
+"hbo:3627": [
+[
+"fete",
+4
+],
+[
+"wäipendreeger",
+2
+],
+[
+"wäipene",
+1
+],
+[
+"säkke",
+1
+],
+[
+"säike",
+1
+],
+[
+"säk",
+1
+]
+],
+"hbo:3641b": [
+[
+"jou",
+105
+],
+[
+"jie",
+2
+],
+[
+"jou sälven",
+1
+],
+[
+"die",
+1
+]
+],
+"hbo:3644": [
+[
+"as",
+3
+],
+[
+"so as",
+2
+]
+],
+"hbo:3651": [
+[
+"so",
+23
+],
+[
+"deeruum",
+4
+],
+[
+"deerätter",
+3
+],
+[
+"fœul",
+1
+],
+[
+"wier",
+1
+],
+[
+"juust so",
+1
+],
+[
+"wiel",
+1
+]
+],
+"hbo:3651a": [
+[
+"apgjuchte",
+1
+],
+[
+"apgjucht",
+1
+]
+],
+"hbo:3653": [
+[
+"fout",
+1
+]
+],
+"hbo:3653a": [
+[
+"amt",
+1
+]
+],
+"hbo:3654": [
+[
+"mägen",
+2
+]
+],
+"hbo:3654b": [
+[
+"mägen",
+1
+]
+],
+"hbo:3667": [
+[
+"kanaan",
+12
+]
+],
+"hbo:3669": [
+[
+"kanaaniter",
+5
+]
+],
+"hbo:3671": [
+[
+"fljoge",
+1
+]
+],
+"hbo:3678": [
+[
+"keningsstoul",
+7
+]
+],
+"hbo:3680": [
+[
+"bidäkte",
+4
+],
+[
+"ferstopje",
+1
+],
+[
+"bidäkt",
+1
+]
+],
+"hbo:3699": [
+[
+"uutreke",
+1
+]
+],
+"hbo:3701": [
+[
+"jeeld",
+6
+],
+[
+"sälverne",
+3
+],
+[
+"sälverstukke",
+1
+],
+[
+"sälver",
+1
+]
+],
+"hbo:3707": [
+[
+"moakeden grimmig",
+1
+],
+[
+"grimmig moakjen",
+1
+]
+],
+"hbo:3709": [
+[
+"hounde",
+2
+],
+[
+"fout",
+1
+]
+],
+"hbo:3713a": [
+[
+"ruugriep",
+1
+]
+],
+"hbo:3716": [
+[
+"kefira",
+1
+]
+],
+"hbo:3722": [
+[
+"skääst strieke",
+1
+]
+],
+"hbo:3724a": [
+[
+"pik",
+1
+]
+],
+"hbo:3727": [
+[
+"souneploate",
+1
+]
+],
+"hbo:3742": [
+[
+"kerubim",
+1
+]
+],
+"hbo:3760a": [
+[
+"karmel",
+1
+]
+],
+"hbo:3767": [
+[
+"bene",
+1
+]
+],
+"hbo:3772": [
+[
+"sloot",
+4
+],
+[
+"slute",
+4
+],
+[
+"sleten",
+3
+],
+[
+"fernäild wädt",
+1
+],
+[
+"slut",
+1
+],
+[
+"ouhauen",
+1
+],
+[
+"slutet",
+1
+],
+[
+"failje",
+1
+]
+],
+"hbo:3778": [
+[
+"chaldäer",
+1
+]
+],
+"hbo:3789": [
+[
+"skríeuwen",
+3
+],
+[
+"skrieuwe",
+2
+],
+[
+"skreeuw",
+1
+],
+[
+"skrieuwen",
+1
+]
+],
+"hbo:3794": [
+[
+"zypern",
+1
+]
+],
+"hbo:3801": [
+[
+"wäiden",
+8
+],
+[
+"klodere",
+1
+]
+],
+"hbo:3807a": [
+[
+"tou",
+79
+],
+[
+"fóar",
+71
+],
+[
+"foar",
+54
+],
+[
+"him",
+33
+],
+[
+"fon",
+23
+],
+[
+"die",
+20
+],
+[
+"mie",
+20
+],
+[
+"ätter",
+19
+]
+],
+"hbo:3807z": [
+[
+"him",
+1
+]
+],
+"hbo:3808": [
+[
+"nit",
+130
+],
+[
+"neen",
+21
+],
+[
+"naan",
+11
+],
+[
+"nooit",
+8
+],
+[
+"niks",
+7
+],
+[
+"nemens",
+3
+],
+[
+"noch nit",
+1
+],
+[
+"nit kon",
+1
+]
+],
+"hbo:3812": [
+[
+"lea",
+1
+]
+],
+"hbo:3816": [
+[
+"foulkere",
+1
+],
+[
+"aan foulk",
+1
+],
+[
+"uur",
+1
+],
+[
+"ljudene",
+1
+]
+],
+"hbo:3820": [
+[
+"haat",
+13
+],
+[
+"haten",
+1
+]
+],
+"hbo:3824": [
+[
+"haat",
+11
+]
+],
+"hbo:3827": [
+[
+"flamme",
+1
+]
+],
+"hbo:3837": [
+[
+"laban",
+4
+]
+],
+"hbo:3843": [
+[
+"stene",
+1
+]
+],
+"hbo:3847": [
+[
+"look oun",
+3
+],
+[
+"laide",
+1
+],
+[
+"klodere",
+1
+]
+],
+"hbo:3858": [
+[
+"fjœrige",
+1
+]
+],
+"hbo:3863": [
+[
+"ach",
+1
+],
+[
+"man",
+1
+]
+],
+"hbo:3865": [
+[
+"lud",
+1
+]
+],
+"hbo:3871": [
+[
+"täffele",
+8
+]
+],
+"hbo:3876": [
+[
+"lot",
+2
+]
+],
+"hbo:3878": [
+[
+"levi",
+2
+]
+],
+"hbo:3881": [
+[
+"levit",
+1
+],
+[
+"leviten",
+1
+]
+],
+"hbo:3885": [
+[
+"gnurreden",
+4
+],
+[
+"gnurje",
+2
+],
+[
+"gnurrede",
+1
+]
+],
+"hbo:3885a": [
+[
+"sliep noacht",
+1
+]
+],
+"hbo:3887c": [
+[
+"uutläzer",
+1
+]
+],
+"hbo:3897": [
+[
+"likkede ap",
+1
+]
+],
+"hbo:3898": [
+[
+"strieden",
+4
+],
+[
+"striede",
+2
+],
+[
+"stridt",
+1
+],
+[
+"stuud stried",
+1
+],
+[
+"stried studen",
+1
+]
+],
+"hbo:3899": [
+[
+"brood",
+16
+],
+[
+"brode",
+1
+],
+[
+"jäärstenbrood",
+1
+]
+],
+"hbo:3905": [
+[
+"twinge",
+1
+],
+[
+"ploageden",
+1
+]
+],
+"hbo:3906": [
+[
+"wo",
+1
+]
+],
+"hbo:3910": [
+[
+"myrrhe",
+2
+]
+],
+"hbo:3915": [
+[
+"noacht",
+21
+],
+[
+"noachte",
+2
+],
+[
+"middernoacht",
+2
+]
+],
+"hbo:3920": [
+[
+"nœmen ien",
+1
+],
+[
+"noom ien",
+1
+],
+[
+"noom in",
+1
+]
+],
+"hbo:3923": [
+[
+"lachisch",
+2
+]
+],
+"hbo:3925": [
+[
+"bileren",
+1
+],
+[
+"bilere",
+1
+]
+],
+"hbo:3931": [
+[
+"spotteden",
+1
+]
+],
+"hbo:3938": [
+[
+"läit íete",
+1
+]
+],
+"hbo:3940": [
+[
+"toartsen",
+2
+]
+],
+"hbo:3947": [
+[
+"noom",
+32
+],
+[
+"nœmen",
+7
+],
+[
+"nomen",
+7
+],
+[
+"níeme",
+6
+],
+[
+"nim",
+5
+],
+[
+"nim oun",
+3
+],
+[
+"níemet",
+2
+],
+[
+"nœmen hiede",
+1
+]
+],
+"hbo:3950": [
+[
+"goaderje",
+2
+],
+[
+"goaderjet",
+1
+],
+[
+"goaderden",
+1
+]
+],
+"hbo:3952": [
+[
+"likked",
+1
+]
+],
+"hbo:3956": [
+[
+"tunge",
+1
+]
+],
+"hbo:3963a": [
+[
+"him",
+114
+],
+[
+"hiere",
+97
+],
+[
+"ze",
+56
+],
+[
+"jo",
+10
+],
+[
+"bee",
+4
+],
+[
+"sik",
+3
+],
+[
+"lid",
+2
+],
+[
+"sien",
+1
+]
+],
+"hbo:3966": [
+[
+"swíede",
+22
+],
+[
+"grote",
+2
+],
+[
+"swíede fœul",
+1
+],
+[
+"luder",
+1
+],
+[
+"krääft",
+1
+],
+[
+"wiet",
+1
+],
+[
+"heel",
+1
+]
+],
+"hbo:3967": [
+[
+"hunderd",
+7
+],
+[
+"trjohunderd",
+3
+],
+[
+"fjauerhunderd",
+2
+],
+[
+"säkshunderddœzend",
+1
+],
+[
+"säkshunderd",
+1
+],
+[
+"eendœzendsogenhunderd",
+1
+],
+[
+"hunderdtachentigdœzend",
+1
+],
+[
+"fjauerhunderdfieftig",
+1
+]
+],
+"hbo:3972": [
+[
+"niks",
+2
+]
+],
+"hbo:3974": [
+[
+"ljoachtere",
+3
+],
+[
+"ljoacht",
+3
+],
+[
+"ljuchter",
+1
+]
+],
+"hbo:3978": [
+[
+"íeten",
+2
+],
+[
+"spieze",
+1
+]
+],
+"hbo:3979": [
+[
+"mest",
+2
+]
+],
+"hbo:3985": [
+[
+"wiel nit",
+1
+],
+[
+"waigerde",
+1
+]
+],
+"hbo:3986": [
+[
+"nit wolt",
+1
+]
+],
+"hbo:3988": [
+[
+"fersmíeten",
+3
+]
+],
+"hbo:3999": [
+[
+"floud",
+6
+]
+],
+"hbo:4013": [
+[
+"mœren bifäästiged",
+1
+]
+],
+"hbo:4024": [
+[
+"migdol",
+1
+]
+],
+"hbo:4026": [
+[
+"touden",
+2
+]
+],
+"hbo:4033": [
+[
+"froamde woonst",
+1
+]
+],
+"hbo:4042": [
+[
+"roat häd",
+1
+]
+],
+"hbo:4043": [
+[
+"skíeld",
+1
+]
+],
+"hbo:4057": [
+[
+"wäistene",
+30
+]
+],
+"hbo:4060": [
+[
+"grote staalte",
+1
+]
+],
+"hbo:4069": [
+[
+"wieruum",
+2
+]
+],
+"hbo:4074": [
+[
+"meder",
+1
+]
+],
+"hbo:4080": [
+[
+"midian",
+7
+],
+[
+"midianiter",
+4
+]
+],
+"hbo:4084": [
+[
+"midian",
+1
+]
+],
+"hbo:4100": [
+[
+"wät",
+20
+],
+[
+"wieruum",
+10
+],
+[
+"wo",
+2
+]
+],
+"hbo:4116": [
+[
+"gau",
+2
+],
+[
+"gunget gau",
+1
+]
+],
+"hbo:4118": [
+[
+"gau",
+2
+]
+],
+"hbo:4120": [
+[
+"gau",
+1
+]
+],
+"hbo:4124": [
+[
+"moab",
+4
+],
+[
+"moabiter",
+1
+]
+],
+"hbo:4127": [
+[
+"fersmilte",
+1
+]
+],
+"hbo:4135": [
+[
+"skällen bisníeden wäide",
+1
+],
+[
+"bisníeden wuud",
+1
+],
+[
+"bisníeden",
+1
+],
+[
+"wuden bisníeden",
+1
+],
+[
+"bisneed",
+1
+]
+],
+"hbo:4136": [
+[
+"juunuur",
+1
+]
+],
+"hbo:4138": [
+[
+"sibbeskup",
+2
+]
+],
+"hbo:4148": [
+[
+"stroafe",
+1
+]
+],
+"hbo:4150": [
+[
+"fergoaderenge",
+3
+],
+[
+"tied",
+2
+],
+[
+"tieden",
+1
+]
+],
+"hbo:4155": [
+[
+"tjuustergaid",
+1
+]
+],
+"hbo:4159": [
+[
+"wundere",
+3
+]
+],
+"hbo:4164": [
+[
+"nood",
+1
+]
+],
+"hbo:4170": [
+[
+"strik",
+1
+]
+],
+"hbo:4172": [
+[
+"skrik",
+1
+]
+],
+"hbo:4174": [
+[
+"wai andeel",
+1
+]
+],
+"hbo:4175": [
+[
+"bogeskutten",
+1
+]
+],
+"hbo:4176": [
+[
+"more",
+1
+]
+],
+"hbo:4179": [
+[
+"morija",
+1
+]
+],
+"hbo:4185": [
+[
+"waas wäg",
+1
+],
+[
+"wieken",
+1
+]
+],
+"hbo:4186": [
+[
+"woonstede",
+1
+],
+[
+"tied",
+1
+]
+],
+"hbo:4191": [
+[
+"stíerve",
+13
+],
+[
+"stoorf",
+11
+],
+[
+"stœurven",
+4
+],
+[
+"dood",
+4
+],
+[
+"doodjen",
+3
+],
+[
+"stoorven",
+2
+],
+[
+"skääst wisse stíerve",
+1
+],
+[
+"wisse",
+1
+]
+],
+"hbo:4194": [
+[
+"dood",
+4
+],
+[
+"stäärft",
+1
+]
+],
+"hbo:4196": [
+[
+"oalter",
+16
+],
+[
+"rookofferoalter",
+1
+],
+[
+"dät",
+1
+],
+[
+"ap oalter",
+1
+]
+],
+"hbo:4201": [
+[
+"doorposte",
+1
+]
+],
+"hbo:4229": [
+[
+"díelge",
+2
+],
+[
+"wol fernäile",
+1
+],
+[
+"fernäile",
+1
+],
+[
+"fernäilde",
+1
+],
+[
+"wuden fernäild",
+1
+]
+],
+"hbo:4236": [
+[
+"droombíelde",
+1
+]
+],
+"hbo:4241": [
+[
+"líeuwend hoolden",
+1
+],
+[
+"nerenge",
+1
+]
+],
+"hbo:4246": [
+[
+"raiedons",
+3
+]
+],
+"hbo:4264": [
+[
+"leger",
+20
+],
+[
+"legere",
+1
+],
+[
+"heer",
+1
+],
+[
+"ljudene",
+1
+]
+],
+"hbo:4266": [
+[
+"mahanaim",
+1
+]
+],
+"hbo:4279": [
+[
+"mäiden",
+2
+]
+],
+"hbo:4283": [
+[
+"uur dai",
+1
+],
+[
+"foulgjende dai",
+1
+],
+[
+"uur mäiden",
+1
+]
+],
+"hbo:4284": [
+[
+"toachten",
+1
+]
+],
+"hbo:4294": [
+[
+"stääf",
+11
+],
+[
+"stom",
+1
+]
+],
+"hbo:4296": [
+[
+"bääd",
+1
+]
+],
+"hbo:4303": [
+[
+"smoakelk íeten",
+1
+]
+],
+"hbo:4305": [
+[
+"riene läite",
+2
+],
+[
+"riene",
+1
+],
+[
+"liet fale",
+1
+]
+],
+"hbo:4306": [
+[
+"rien",
+2
+]
+],
+"hbo:4307": [
+[
+"postene",
+1
+]
+],
+"hbo:4310": [
+[
+"wäl",
+9
+],
+[
+"man",
+1
+],
+[
+"wät",
+1
+]
+],
+"hbo:4315": [
+[
+"bääste",
+1
+]
+],
+"hbo:4325": [
+[
+"woater",
+53
+],
+[
+"dät woater",
+3
+],
+[
+"woaterwälle",
+1
+],
+[
+"woaterfljote",
+1
+],
+[
+"woaterpoute",
+1
+]
+],
+"hbo:4327": [
+[
+"oard",
+10
+]
+],
+"hbo:4341": [
+[
+"piene",
+2
+]
+],
+"hbo:4345": [
+[
+"gitter",
+1
+]
+],
+"hbo:4347": [
+[
+"sloacht",
+1
+]
+],
+"hbo:4372": [
+[
+"täk",
+1
+],
+[
+"däkken",
+1
+]
+],
+"hbo:4373": [
+[
+"fœul",
+1
+]
+],
+"hbo:4376": [
+[
+"ferkope",
+2
+],
+[
+"ferkopede",
+2
+],
+[
+"ferkoped",
+2
+],
+[
+"ferkopeden",
+1
+]
+],
+"hbo:4385": [
+[
+"skrift",
+1
+]
+],
+"hbo:4390": [
+[
+"fället",
+4
+],
+[
+"ful",
+2
+],
+[
+"moakede ful",
+2
+],
+[
+"koom",
+1
+],
+[
+"moake ful",
+1
+],
+[
+"fulle",
+1
+],
+[
+"ful wuud",
+1
+],
+[
+"ful weze",
+1
+]
+],
+"hbo:4392": [
+[
+"fulle",
+1
+],
+[
+"ful",
+1
+]
+],
+"hbo:4393": [
+[
+"ful",
+2
+]
+],
+"hbo:4397": [
+[
+"ängel",
+9
+],
+[
+"boden",
+3
+],
+[
+"bode",
+3
+],
+[
+"ängele",
+1
+],
+[
+"monljude",
+1
+]
+],
+"hbo:4399": [
+[
+"wíerk",
+5
+],
+[
+"oarbaid",
+2
+]
+],
+"hbo:4410": [
+[
+"keningriek",
+2
+]
+],
+"hbo:4411": [
+[
+"herebäärge",
+1
+]
+],
+"hbo:4417": [
+[
+"soaltsee",
+1
+]
+],
+"hbo:4421": [
+[
+"oorlog",
+3
+],
+[
+"suldoaten",
+3
+],
+[
+"stried",
+1
+]
+],
+"hbo:4422": [
+[
+"undkume",
+1
+]
+],
+"hbo:4427": [
+[
+"heerskede",
+3
+],
+[
+"kening",
+2
+],
+[
+"kening wäide",
+1
+],
+[
+"heerskje",
+1
+],
+[
+"moakeden kening",
+1
+],
+[
+"wuud kening",
+1
+],
+[
+"heerskup",
+1
+]
+],
+"hbo:4428": [
+[
+"kening",
+57
+],
+[
+"keninge",
+11
+],
+[
+"kenige",
+2
+]
+],
+"hbo:4430": [
+[
+"kening",
+1
+]
+],
+"hbo:4435": [
+[
+"milka",
+1
+]
+],
+"hbo:4438": [
+[
+"keningriek",
+1
+]
+],
+"hbo:4441a": [
+[
+"malkija",
+1
+]
+],
+"hbo:4442": [
+[
+"melchisedek",
+1
+]
+],
+"hbo:4444": [
+[
+"malkischua",
+1
+]
+],
+"hbo:4467": [
+[
+"keningriek",
+7
+],
+[
+"keningrieke",
+2
+]
+],
+"hbo:4475": [
+[
+"heersker",
+2
+]
+],
+"hbo:4478a": [
+[
+"wät",
+1
+]
+],
+"hbo:4480": [
+[
+"fon",
+134
+],
+[
+"uut",
+88
+],
+[
+"fóar",
+18
+],
+[
+"as",
+13
+],
+[
+"ätter",
+7
+],
+[
+"deerfon",
+6
+],
+[
+"under",
+5
+],
+[
+"buppe",
+5
+]
+],
+"hbo:4481": [
+[
+"fon",
+1
+]
+],
+"hbo:4494": [
+[
+"stede",
+1
+]
+],
+"hbo:4496": [
+[
+"räästede",
+1
+]
+],
+"hbo:4501": [
+[
+"ljuchter",
+1
+]
+],
+"hbo:4503": [
+[
+"jääfte",
+4
+],
+[
+"eeuwendoffer",
+2
+]
+],
+"hbo:4513": [
+[
+"ferwaigerd",
+1
+]
+],
+"hbo:4519": [
+[
+"manasse",
+2
+]
+],
+"hbo:4522": [
+[
+"oarbaid",
+1
+],
+[
+"twangsoarbaidere",
+1
+]
+],
+"hbo:4539": [
+[
+"fóarhong",
+2
+]
+],
+"hbo:4541": [
+[
+"jetene",
+2
+]
+],
+"hbo:4543": [
+[
+"spiekere",
+1
+]
+],
+"hbo:4550": [
+[
+"stede stede",
+1
+],
+[
+"stede",
+1
+]
+],
+"hbo:4554": [
+[
+"íeten",
+1
+]
+],
+"hbo:4557": [
+[
+"tällen",
+2
+],
+[
+"ätter fœul",
+1
+],
+[
+"fœul",
+1
+]
+],
+"hbo:4564": [
+[
+"ferstoppede",
+1
+]
+],
+"hbo:4578": [
+[
+"lieuw",
+2
+],
+[
+"uut",
+1
+]
+],
+"hbo:4580": [
+[
+"brood",
+1
+]
+],
+"hbo:4583": [
+[
+"wonenge",
+1
+]
+],
+"hbo:4591": [
+[
+"litje",
+1
+],
+[
+"minner",
+1
+]
+],
+"hbo:4592": [
+[
+"bitje",
+3
+],
+[
+"litje",
+1
+],
+[
+"min",
+1
+]
+],
+"hbo:4601": [
+[
+"maacha",
+1
+]
+],
+"hbo:4605": [
+[
+"buppe",
+3
+],
+[
+"hoog",
+1
+],
+[
+"deeruur",
+1
+],
+[
+"oun",
+1
+]
+],
+"hbo:4608": [
+[
+"uumhoog",
+1
+]
+],
+"hbo:4609": [
+[
+"raize",
+1
+]
+],
+"hbo:4611": [
+[
+"däide",
+1
+]
+],
+"hbo:4616": [
+[
+"uum wille",
+3
+]
+],
+"hbo:4634": [
+[
+"heer",
+1
+],
+[
+"leger",
+1
+]
+],
+"hbo:4639": [
+[
+"oarbaid",
+1
+],
+[
+"wíerk",
+1
+],
+[
+"däide",
+1
+]
+],
+"hbo:4643": [
+[
+"tegede",
+1
+]
+],
+"hbo:4656": [
+[
+"gruwelbíelde",
+1
+],
+[
+"bíelde",
+1
+]
+],
+"hbo:4672": [
+[
+"foont",
+5
+],
+[
+"foonten",
+2
+],
+[
+"fœunden",
+2
+],
+[
+"fœunden häbe",
+1
+],
+[
+"häbe fœunden",
+1
+],
+[
+"kume",
+1
+],
+[
+"fiende",
+1
+]
+],
+"hbo:4680": [
+[
+"wrang",
+1
+]
+],
+"hbo:4682": [
+[
+"uungesœurde brode",
+1
+]
+],
+"hbo:4687": [
+[
+"gebode",
+7
+],
+[
+"gebod",
+1
+]
+],
+"hbo:4696": [
+[
+"stíern",
+2
+]
+],
+"hbo:4700": [
+[
+"simboale",
+1
+]
+],
+"hbo:4713": [
+[
+"ägypter",
+5
+],
+[
+"ägypten",
+3
+]
+],
+"hbo:4714": [
+[
+"ägypten",
+94
+],
+[
+"ägypter",
+28
+],
+[
+"ätter ägypten",
+2
+]
+],
+"hbo:4719": [
+[
+"makkeda",
+1
+]
+],
+"hbo:4720": [
+[
+"heligdum",
+1
+]
+],
+"hbo:4723a": [
+[
+"fergoaderde",
+1
+]
+],
+"hbo:4725": [
+[
+"stede",
+11
+],
+[
+"hœus",
+1
+]
+],
+"hbo:4731": [
+[
+"stääf",
+1
+]
+],
+"hbo:4735": [
+[
+"fäi",
+8
+]
+],
+"hbo:4736": [
+[
+"koped",
+1
+]
+],
+"hbo:4751": [
+[
+"bitter",
+1
+]
+],
+"hbo:4758": [
+[
+"uutsjoon",
+2
+],
+[
+"sjoon",
+1
+],
+[
+"ferskienenge",
+1
+]
+],
+"hbo:4766": [
+[
+"woakse",
+1
+]
+],
+"hbo:4775": [
+[
+"apstounde",
+1
+],
+[
+"stuud ap",
+1
+]
+],
+"hbo:4784": [
+[
+"uunherig wezen",
+1
+]
+],
+"hbo:4792": [
+[
+"merom",
+1
+]
+],
+"hbo:4808": [
+[
+"strieden",
+1
+]
+],
+"hbo:4809": [
+[
+"meríba",
+1
+]
+],
+"hbo:4813": [
+[
+"mirjam",
+2
+]
+],
+"hbo:4818": [
+[
+"woain",
+3
+],
+[
+"woaine",
+2
+]
+],
+"hbo:4820": [
+[
+"bidrog",
+2
+]
+],
+"hbo:4832": [
+[
+"hälpe",
+1
+]
+],
+"hbo:4843": [
+[
+"moakeden bitter",
+1
+]
+],
+"hbo:4844": [
+[
+"bittere kruude",
+1
+]
+],
+"hbo:4853a": [
+[
+"woud",
+1
+]
+],
+"hbo:4863": [
+[
+"bakfäte",
+1
+]
+],
+"hbo:4871": [
+[
+"hoald",
+1
+]
+],
+"hbo:4872": [
+[
+"mose",
+113
+],
+[
+"mose mose",
+1
+]
+],
+"hbo:4886": [
+[
+"soolved",
+2
+],
+[
+"soolve",
+1
+],
+[
+"soolvede",
+1
+],
+[
+"soolveden",
+1
+]
+],
+"hbo:4888": [
+[
+"soolvoulje",
+1
+]
+],
+"hbo:4889": [
+[
+"fernäile",
+1
+]
+],
+"hbo:4900": [
+[
+"hoalden fout",
+1
+]
+],
+"hbo:4904": [
+[
+"komer",
+1
+],
+[
+"bäd",
+1
+]
+],
+"hbo:4908": [
+[
+"tält",
+5
+]
+],
+"hbo:4910": [
+[
+"heerskje",
+5
+],
+[
+"heerskjen",
+1
+],
+[
+"skäl heerskje",
+1
+],
+[
+"uur",
+1
+],
+[
+"heersker",
+1
+]
+],
+"hbo:4924b": [
+[
+"bääste",
+1
+]
+],
+"hbo:4929": [
+[
+"häftenze",
+3
+]
+],
+"hbo:4931": [
+[
+"biwoarje",
+1
+],
+[
+"bifääl",
+1
+]
+],
+"hbo:4932": [
+[
+"twäie",
+2
+],
+[
+"twäide",
+1
+]
+],
+"hbo:4940": [
+[
+"oard",
+1
+],
+[
+"känne",
+1
+],
+[
+"sibbeskup",
+1
+]
+],
+"hbo:4941": [
+[
+"gjucht",
+5
+],
+[
+"skedengen",
+2
+],
+[
+"wieze",
+1
+],
+[
+"bruuk",
+1
+]
+],
+"hbo:4943": [
+[
+"skäl äärvje",
+1
+]
+],
+"hbo:4945": [
+[
+"skenkere",
+1
+]
+],
+"hbo:4947": [
+[
+"boolke",
+1
+]
+],
+"hbo:4948": [
+[
+"wicht",
+1
+]
+],
+"hbo:4951": [
+[
+"heerskup",
+2
+]
+],
+"hbo:4959": [
+[
+"bitaastede",
+1
+],
+[
+"griepe",
+1
+]
+],
+"hbo:4960": [
+[
+"mäil",
+1
+]
+],
+"hbo:4970": [
+[
+"loange",
+1
+],
+[
+"wo",
+1
+]
+],
+"hbo:4975": [
+[
+"leenden",
+1
+],
+[
+"gjome",
+1
+]
+],
+"hbo:4993b": [
+[
+"loange",
+2
+],
+[
+"wäide stíerve",
+1
+],
+[
+"konnen",
+1
+],
+[
+"líeuwend läite",
+1
+],
+[
+"langer",
+1
+],
+[
+"stil",
+1
+],
+[
+"here",
+1
+],
+[
+"umekume",
+1
+]
+],
+"hbo:4994": [
+[
+"nu",
+3
+],
+[
+"daach",
+2
+],
+[
+"lät",
+1
+],
+[
+"dan",
+1
+]
+],
+"hbo:4995": [
+[
+"rau",
+1
+]
+],
+"hbo:4997": [
+[
+"wiensäkke",
+1
+]
+],
+"hbo:5002": [
+[
+"boalt",
+4
+],
+[
+"kwädt",
+2
+]
+],
+"hbo:5003": [
+[
+"uurhœurje",
+1
+]
+],
+"hbo:5006": [
+[
+"feroachtje",
+1
+],
+[
+"feroachted",
+1
+]
+],
+"hbo:5009": [
+[
+"suftjen",
+3
+]
+],
+"hbo:5012": [
+[
+"rupen",
+1
+]
+],
+"hbo:5015b": [
+[
+"nebo",
+1
+]
+],
+"hbo:5018": [
+[
+"nebusaradan",
+1
+]
+],
+"hbo:5019": [
+[
+"nebukadnezar",
+1
+]
+],
+"hbo:5027": [
+[
+"sjo",
+1
+],
+[
+"sjoon",
+1
+]
+],
+"hbo:5028": [
+[
+"nebat",
+1
+]
+],
+"hbo:5030": [
+[
+"profeet",
+7
+],
+[
+"profete",
+5
+]
+],
+"hbo:5031": [
+[
+"profetinne",
+1
+]
+],
+"hbo:5045": [
+[
+"negev",
+1
+]
+],
+"hbo:5046": [
+[
+"häd kweden",
+1
+],
+[
+"fertälde",
+1
+],
+[
+"uutläze",
+1
+],
+[
+"kundig moaked",
+1
+],
+[
+"fertälden",
+1
+],
+[
+"täld",
+1
+],
+[
+"kwede",
+1
+],
+[
+"fertälle",
+1
+]
+],
+"hbo:5048": [
+[
+"juunuur",
+2
+],
+[
+"fóar",
+2
+],
+[
+"paset",
+1
+],
+[
+"liekuut",
+1
+]
+],
+"hbo:5050": [
+[
+"apgeen",
+1
+]
+],
+"hbo:5057": [
+[
+"heersker",
+2
+]
+],
+"hbo:5060": [
+[
+"skällen ounfoatje",
+1
+]
+],
+"hbo:5061": [
+[
+"ploage",
+1
+]
+],
+"hbo:5062": [
+[
+"ploagje",
+1
+],
+[
+"sluug",
+1
+],
+[
+"sloain",
+1
+]
+],
+"hbo:5063": [
+[
+"ploage",
+1
+]
+],
+"hbo:5065": [
+[
+"bitringere",
+2
+]
+],
+"hbo:5066": [
+[
+"kemen nai",
+2
+],
+[
+"koom nai",
+2
+],
+[
+"geen",
+1
+],
+[
+"geen tichte",
+1
+],
+[
+"kumet",
+1
+],
+[
+"broachten",
+1
+]
+],
+"hbo:5067": [
+[
+"dom",
+1
+]
+],
+"hbo:5068": [
+[
+"drift",
+1
+]
+],
+"hbo:5070": [
+[
+"nadab",
+1
+]
+],
+"hbo:5071": [
+[
+"jääfte fräiwillig",
+1
+]
+],
+"hbo:5080": [
+[
+"ferleden",
+1
+]
+],
+"hbo:5089a": [
+[
+"hier",
+6
+],
+[
+"et",
+3
+],
+[
+"ze",
+1
+]
+],
+"hbo:5090": [
+[
+"drieuw",
+1
+],
+[
+"dreeuw",
+1
+],
+[
+"liet waie",
+1
+],
+[
+"foare",
+1
+]
+],
+"hbo:5104": [
+[
+"stroom",
+3
+],
+[
+"dän",
+1
+],
+[
+"fljoot",
+1
+]
+],
+"hbo:5105a": [
+[
+"uus",
+84
+],
+[
+"wie",
+14
+],
+[
+"mäd",
+1
+]
+],
+"hbo:5105b": [
+[
+"deerfon",
+9
+],
+[
+"him",
+4
+],
+[
+"ze",
+3
+],
+[
+"hie",
+2
+],
+[
+"et",
+2
+],
+[
+"deeruut",
+1
+],
+[
+"deertou",
+1
+],
+[
+"een stuk",
+1
+]
+],
+"hbo:5115a": [
+[
+"priezje",
+1
+]
+],
+"hbo:5117": [
+[
+"koom tou raue",
+1
+],
+[
+"lieten deel",
+1
+],
+[
+"lieten blieuwe",
+1
+],
+[
+"roate raue",
+1
+],
+[
+"raue roat",
+1
+],
+[
+"rääst roat",
+1
+]
+],
+"hbo:5126": [
+[
+"nun",
+3
+]
+],
+"hbo:5127": [
+[
+"fluchtede",
+4
+],
+[
+"fluchteden",
+2
+],
+[
+"fluchtje",
+1
+],
+[
+"ferstoppen",
+1
+]
+],
+"hbo:5128": [
+[
+"liet umetou gunge",
+1
+]
+],
+"hbo:5141": [
+[
+"ringe",
+2
+],
+[
+"ring",
+1
+]
+],
+"hbo:5146": [
+[
+"noach",
+21
+]
+],
+"hbo:5148": [
+[
+"latte",
+2
+],
+[
+"leden",
+1
+]
+],
+"hbo:5152": [
+[
+"nahor",
+2
+]
+],
+"hbo:5157": [
+[
+"äärvdeel reke",
+1
+]
+],
+"hbo:5158": [
+[
+"fljoot",
+3
+],
+[
+"woaterfljote",
+1
+]
+],
+"hbo:5159": [
+[
+"äärvdeel",
+2
+]
+],
+"hbo:5162": [
+[
+"gjoude",
+1
+],
+[
+"gjout mie",
+1
+],
+[
+"wuud traasted",
+1
+],
+[
+"traastjen",
+1
+],
+[
+"traastje",
+1
+],
+[
+"bisinne",
+1
+],
+[
+"diede leed",
+1
+]
+],
+"hbo:5168": [
+[
+"wie",
+2
+]
+],
+"hbo:5175": [
+[
+"neder",
+6
+]
+],
+"hbo:5178": [
+[
+"bronse",
+2
+],
+[
+"kätten bronse",
+1
+]
+],
+"hbo:5186": [
+[
+"sträkke uut",
+6
+],
+[
+"sträkte uut",
+6
+],
+[
+"uutsträkke",
+1
+],
+[
+"fíerden wai",
+1
+]
+],
+"hbo:5188": [
+[
+"oorringe",
+1
+]
+],
+"hbo:5193": [
+[
+"ploantede",
+1
+]
+],
+"hbo:5204a": [
+[
+"mie",
+31
+],
+[
+"iek",
+8
+],
+[
+"latte",
+1
+],
+[
+"mie íete",
+1
+],
+[
+"noom",
+1
+]
+],
+"hbo:5207": [
+[
+"swäite",
+2
+]
+],
+"hbo:5216": [
+[
+"laampen",
+1
+]
+],
+"hbo:5219": [
+[
+"ruukwíerk",
+2
+]
+],
+"hbo:5221": [
+[
+"sluug",
+9
+],
+[
+"slo",
+5
+],
+[
+"slugen",
+3
+],
+[
+"doodsloain",
+3
+],
+[
+"sloain",
+2
+],
+[
+"fernäile",
+1
+],
+[
+"umebrange",
+1
+],
+[
+"sluug dood",
+1
+]
+],
+"hbo:5227": [
+[
+"foar",
+1
+],
+[
+"juunuur",
+1
+]
+],
+"hbo:5230": [
+[
+"lieten rood",
+1
+]
+],
+"hbo:5234": [
+[
+"koande",
+4
+],
+[
+"luk",
+1
+],
+[
+"koanden",
+1
+]
+],
+"hbo:5234a": [
+[
+"died as froamde",
+1
+]
+],
+"hbo:5236": [
+[
+"froamden",
+1
+]
+],
+"hbo:5237": [
+[
+"froamd",
+1
+]
+],
+"hbo:5254": [
+[
+"stoalde ap ju prouve",
+1
+],
+[
+"prouve stale",
+1
+],
+[
+"stale ap prouve",
+1
+],
+[
+"ap prouve stoald",
+1
+],
+[
+"ap prouve stalen",
+1
+]
+],
+"hbo:5265": [
+[
+"brieken ap",
+6
+],
+[
+"loken",
+2
+],
+[
+"fout genen",
+1
+],
+[
+"sunt wai gungen",
+1
+],
+[
+"kemen",
+1
+],
+[
+"färe luke",
+1
+],
+[
+"geen häär",
+1
+],
+[
+"apbriek",
+1
+]
+],
+"hbo:5271": [
+[
+"jungigaid",
+1
+]
+],
+"hbo:5275": [
+[
+"skoue",
+2
+]
+],
+"hbo:5283": [
+[
+"naaman",
+2
+]
+],
+"hbo:5287": [
+[
+"smeet",
+1
+]
+],
+"hbo:5288": [
+[
+"wäänt",
+11
+],
+[
+"knjuchte",
+2
+],
+[
+"junge",
+2
+],
+[
+"wäänte",
+1
+],
+[
+"litjen wäänt",
+1
+],
+[
+"jungen",
+1
+],
+[
+"bäiden",
+1
+]
+],
+"hbo:5291": [
+[
+"fauenen",
+1
+],
+[
+"wucht",
+1
+]
+],
+"hbo:5301": [
+[
+"bloos",
+1
+]
+],
+"hbo:5307": [
+[
+"fäl",
+5
+],
+[
+"fale",
+3
+],
+[
+"stätte ien",
+2
+],
+[
+"fälen",
+2
+],
+[
+"liet fale",
+1
+],
+[
+"fällen",
+1
+],
+[
+"falen",
+1
+],
+[
+"bleeuw uut",
+1
+]
+],
+"hbo:5310": [
+[
+"slugen stukken",
+1
+]
+],
+"hbo:5310a": [
+[
+"bisät wuden",
+1
+]
+],
+"hbo:5315": [
+[
+"skäpsele",
+5
+],
+[
+"sele",
+5
+],
+[
+"moanskene",
+2
+],
+[
+"wezen",
+1
+],
+[
+"ljudene",
+1
+],
+[
+"líeuwend",
+1
+]
+],
+"hbo:5321": [
+[
+"naftali",
+3
+]
+],
+"hbo:5324": [
+[
+"bleeuw stounden",
+1
+]
+],
+"hbo:5337": [
+[
+"rädded",
+2
+],
+[
+"rädde",
+1
+],
+[
+"rädjen",
+1
+],
+[
+"spoard",
+1
+],
+[
+"plunderden uut",
+1
+]
+],
+"hbo:5347": [
+[
+"wieuw",
+3
+],
+[
+"ku",
+1
+]
+],
+"hbo:5352": [
+[
+"skeeldloos läite",
+1
+]
+],
+"hbo:5358": [
+[
+"wreke",
+1
+]
+],
+"hbo:5375": [
+[
+"mäd",
+5
+],
+[
+"skaude uumhoog",
+3
+],
+[
+"drege",
+3
+],
+[
+"drugen",
+2
+],
+[
+"hoaljen",
+2
+],
+[
+"wäipendreeger",
+2
+],
+[
+"hoog ap",
+1
+],
+[
+"moakede luud",
+1
+]
+],
+"hbo:5377": [
+[
+"häd ferlat",
+1
+]
+],
+"hbo:5381": [
+[
+"kemen nai",
+1
+]
+],
+"hbo:5387": [
+[
+"haudljude",
+3
+],
+[
+"loundherene",
+1
+],
+[
+"upperste",
+1
+]
+],
+"hbo:5394": [
+[
+"luk uut",
+1
+],
+[
+"uutdrift",
+1
+]
+],
+"hbo:5397": [
+[
+"omme",
+2
+]
+],
+"hbo:5401": [
+[
+"käste",
+3
+],
+[
+"here",
+1
+]
+],
+"hbo:5406": [
+[
+"bräif",
+1
+]
+],
+"hbo:5408": [
+[
+"stukke häuwe",
+1
+],
+[
+"häuw stukke",
+1
+]
+],
+"hbo:5414": [
+[
+"reke",
+23
+],
+[
+"roat",
+16
+],
+[
+"roate",
+15
+],
+[
+"rakt",
+6
+],
+[
+"sätte",
+5
+],
+[
+"häd roat",
+3
+],
+[
+"reken",
+3
+],
+[
+"läze",
+3
+]
+],
+"hbo:5416": [
+[
+"natan",
+5
+]
+],
+"hbo:5422": [
+[
+"deelríeten",
+1
+]
+],
+"hbo:5437": [
+[
+"genen umetou",
+3
+],
+[
+"kemen uum touhope",
+1
+],
+[
+"geen wai",
+1
+],
+[
+"latte uum",
+1
+],
+[
+"uum umetougunge",
+1
+],
+[
+"week uut",
+1
+],
+[
+"umekíerd",
+1
+]
+],
+"hbo:5439": [
+[
+"rundumetou",
+6
+],
+[
+"rund uum",
+2
+],
+[
+"uum",
+1
+],
+[
+"ap alle sieden",
+1
+],
+[
+"rund tou",
+1
+]
+],
+"hbo:5442": [
+[
+"busk",
+1
+]
+],
+"hbo:5445": [
+[
+"drege",
+1
+]
+],
+"hbo:5450": [
+[
+"oarbaid",
+3
+]
+],
+"hbo:5459": [
+[
+"bisundere oaindum",
+1
+]
+],
+"hbo:5462": [
+[
+"sloot tou",
+2
+],
+[
+"iensleten",
+1
+],
+[
+"tousleten",
+1
+],
+[
+"fääst tousleten",
+1
+]
+],
+"hbo:5470": [
+[
+"häftenze",
+2
+]
+],
+"hbo:5483": [
+[
+"houngste",
+3
+],
+[
+"houngst",
+2
+]
+],
+"hbo:5488": [
+[
+"rait",
+2
+],
+[
+"raitsee",
+1
+]
+],
+"hbo:5493": [
+[
+"noom wäg",
+2
+],
+[
+"noom",
+1
+],
+[
+"tichter bie gunge",
+1
+],
+[
+"tichter koom",
+1
+],
+[
+"liet fääst sitte",
+1
+],
+[
+"oufalen",
+1
+],
+[
+"wäg",
+1
+],
+[
+"liet wäg",
+1
+]
+],
+"hbo:5503": [
+[
+"koopljude",
+2
+]
+],
+"hbo:5512a": [
+[
+"sin",
+2
+]
+],
+"hbo:5514": [
+[
+"sinai",
+8
+]
+],
+"hbo:5518": [
+[
+"potte",
+1
+]
+],
+"hbo:5523": [
+[
+"sukkot",
+1
+]
+],
+"hbo:5545": [
+[
+"ferjeeuwe",
+1
+],
+[
+"ferjeeuwen",
+1
+],
+[
+"fertíegje",
+1
+]
+],
+"hbo:5553": [
+[
+"rutse",
+3
+]
+],
+"hbo:5561": [
+[
+"swäite",
+1
+]
+],
+"hbo:5564": [
+[
+"läze",
+1
+]
+],
+"hbo:5572": [
+[
+"toudenbusk",
+4
+],
+[
+"die toudenbusk",
+1
+]
+],
+"hbo:5582": [
+[
+"stutten",
+1
+]
+],
+"hbo:5587": [
+[
+"toachten",
+1
+]
+],
+"hbo:5602": [
+[
+"skoale",
+1
+]
+],
+"hbo:5608": [
+[
+"tälle",
+3
+],
+[
+"fertälde",
+3
+],
+[
+"fertälden",
+2
+],
+[
+"mäite",
+1
+]
+],
+"hbo:5608a": [
+[
+"skriftgeleerde",
+2
+]
+],
+"hbo:5612": [
+[
+"bouk",
+5
+]
+],
+"hbo:5617": [
+[
+"sefarwajim",
+1
+]
+],
+"hbo:5619": [
+[
+"stenigje",
+1
+]
+],
+"hbo:5631": [
+[
+"hoafamtsmon",
+1
+]
+],
+"hbo:5641": [
+[
+"ferstoppede",
+1
+]
+],
+"hbo:5647": [
+[
+"tjoonje",
+6
+],
+[
+"tjoonjet",
+3
+],
+[
+"tjoonjen",
+3
+],
+[
+"tjoond",
+3
+],
+[
+"oarbaidjen",
+2
+],
+[
+"tjoonde",
+2
+],
+[
+"tjoonden",
+2
+],
+[
+"mout tjoonje",
+1
+]
+],
+"hbo:5650": [
+[
+"knjucht",
+18
+],
+[
+"knjuchte",
+17
+],
+[
+"sklove",
+5
+],
+[
+"knjuchtskup",
+2
+]
+],
+"hbo:5656": [
+[
+"oarbaid",
+4
+],
+[
+"tjoonst",
+3
+],
+[
+"knjuchtskup",
+2
+],
+[
+"wíerk",
+1
+]
+],
+"hbo:5668": [
+[
+"uum wille",
+2
+],
+[
+"dät",
+1
+]
+],
+"hbo:5674": [
+[
+"gunge",
+2
+],
+[
+"uur gunge",
+2
+],
+[
+"uurgeen",
+2
+],
+[
+"geen",
+1
+],
+[
+"foarbiekemen",
+1
+],
+[
+"gung häär",
+1
+],
+[
+"truchgunge",
+1
+],
+[
+"ountoutreden",
+1
+]
+],
+"hbo:5676": [
+[
+"uur siede",
+2
+],
+[
+"juunsiede",
+1
+]
+],
+"hbo:5677": [
+[
+"eber",
+2
+]
+],
+"hbo:5680": [
+[
+"hebräer",
+6
+],
+[
+"hebräiske",
+1
+]
+],
+"hbo:5682": [
+[
+"abarim",
+1
+]
+],
+"hbo:5695": [
+[
+"kolig",
+4
+],
+[
+"kolige",
+1
+]
+],
+"hbo:5699": [
+[
+"woaine",
+2
+]
+],
+"hbo:5700a": [
+[
+"eglon",
+2
+]
+],
+"hbo:5703": [
+[
+"eeuwige",
+1
+]
+],
+"hbo:5704": [
+[
+"bit",
+35
+],
+[
+"in",
+4
+],
+[
+"wo",
+3
+],
+[
+"un",
+2
+],
+[
+"an",
+2
+],
+[
+"do",
+1
+],
+[
+"deerwai",
+1
+],
+[
+"aan",
+1
+]
+],
+"hbo:5707": [
+[
+"tjuge",
+1
+]
+],
+"hbo:5712": [
+[
+"meente",
+18
+],
+[
+"fergoaderenge meente",
+1
+],
+[
+"ju meente",
+1
+],
+[
+"fergoaderenge",
+1
+]
+],
+"hbo:5715": [
+[
+"tjugenze",
+3
+],
+[
+"tjugenzen",
+1
+]
+],
+"hbo:5731": [
+[
+"eden",
+3
+]
+],
+"hbo:5749a": [
+[
+"roupe tjuge",
+1
+],
+[
+"woarskauje",
+1
+]
+],
+"hbo:5750": [
+[
+"noch",
+13
+],
+[
+"moor",
+13
+],
+[
+"in",
+1
+],
+[
+"insen",
+1
+],
+[
+"noch insen",
+1
+],
+[
+"so loange",
+1
+],
+[
+"kume noch",
+1
+],
+[
+"loange tied",
+1
+]
+],
+"hbo:5755a": [
+[
+"awa",
+1
+]
+],
+"hbo:5769": [
+[
+"eeuwigaid",
+8
+],
+[
+"eeuwigen",
+2
+],
+[
+"altied",
+1
+],
+[
+"kumende",
+1
+],
+[
+"eeuwige",
+1
+],
+[
+"eeuwich",
+1
+],
+[
+"eeuwig",
+1
+]
+],
+"hbo:5771": [
+[
+"uungjucht",
+4
+],
+[
+"skeeld",
+2
+],
+[
+"sänden",
+1
+]
+],
+"hbo:5774": [
+[
+"skällen fljoge",
+1
+]
+],
+"hbo:5775": [
+[
+"fœgele",
+10
+]
+],
+"hbo:5782": [
+[
+"woakede ap",
+1
+]
+],
+"hbo:5785": [
+[
+"fäl",
+2
+]
+],
+"hbo:5786": [
+[
+"stieten uut",
+1
+]
+],
+"hbo:5794": [
+[
+"stäärke",
+1
+],
+[
+"stäärk",
+1
+]
+],
+"hbo:5795": [
+[
+"bukke",
+2
+]
+],
+"hbo:5797": [
+[
+"stäärkhaid",
+1
+]
+],
+"hbo:5800": [
+[
+"ferlieten",
+3
+],
+[
+"lät",
+2
+],
+[
+"skäl ferläite",
+1
+],
+[
+"ferläiten häd",
+1
+],
+[
+"ferläite",
+1
+],
+[
+"fersmeet",
+1
+]
+],
+"hbo:5804": [
+[
+"gaza",
+1
+]
+],
+"hbo:5825": [
+[
+"aseka",
+2
+]
+],
+"hbo:5826": [
+[
+"hälpet",
+1
+],
+[
+"hälp",
+1
+]
+],
+"hbo:5828": [
+[
+"hälper",
+1
+]
+],
+"hbo:5830": [
+[
+"esra",
+5
+]
+],
+"hbo:5857": [
+[
+"ai",
+1
+]
+],
+"hbo:5867a": [
+[
+"elam",
+1
+]
+],
+"hbo:5869": [
+[
+"ogene",
+31
+],
+[
+"fóar",
+5
+],
+[
+"fóar ogene",
+4
+],
+[
+"wälle",
+2
+],
+[
+"uumhoog",
+2
+],
+[
+"bihoaget",
+1
+],
+[
+"uutsjoon",
+1
+],
+[
+"wällen",
+1
+]
+],
+"hbo:5889": [
+[
+"swäk",
+1
+]
+],
+"hbo:5892": [
+[
+"stääd",
+17
+],
+[
+"stede",
+12
+],
+[
+"älke stääd",
+1
+]
+],
+"hbo:5903": [
+[
+"noakend",
+3
+]
+],
+"hbo:5921": [
+[
+"ap",
+83
+],
+[
+"uur",
+51
+],
+[
+"juun",
+19
+],
+[
+"an",
+17
+],
+[
+"fon",
+11
+],
+[
+"uum",
+10
+],
+[
+"ätter",
+8
+],
+[
+"mäd",
+7
+]
+],
+"hbo:5922": [
+[
+"mäd",
+1
+]
+],
+"hbo:5923": [
+[
+"juk",
+4
+]
+],
+"hbo:5927": [
+[
+"kemen uumhoog",
+4
+],
+[
+"uutlat",
+4
+],
+[
+"steeg",
+4
+],
+[
+"kemen",
+3
+],
+[
+"uumhoog luke",
+3
+],
+[
+"fout broacht",
+3
+],
+[
+"roate wai",
+2
+],
+[
+"wierume gunge",
+2
+]
+],
+"hbo:5929": [
+[
+"bledere",
+1
+],
+[
+"bled",
+1
+]
+],
+"hbo:5930": [
+[
+"broundoffer",
+9
+],
+[
+"broundoffere",
+2
+],
+[
+"broundofferoalter",
+1
+]
+],
+"hbo:5945a": [
+[
+"hoogste",
+3
+]
+],
+"hbo:5953": [
+[
+"ferspotje",
+1
+]
+],
+"hbo:5959": [
+[
+"fauene",
+1
+]
+],
+"hbo:5971": [
+[
+"foulk",
+107
+],
+[
+"ljudene",
+6
+],
+[
+"foulkere",
+4
+],
+[
+"dät foulk",
+2
+],
+[
+"hele foulk",
+1
+],
+[
+"heer",
+1
+],
+[
+"dät",
+1
+],
+[
+"suldoaten",
+1
+]
+],
+"hbo:5971a": [
+[
+"foulk",
+3
+]
+],
+"hbo:5973": [
+[
+"mäd",
+28
+],
+[
+"bie",
+9
+],
+[
+"juun",
+3
+],
+[
+"an",
+2
+],
+[
+"fon",
+2
+]
+],
+"hbo:5975": [
+[
+"bistounde",
+4
+],
+[
+"stuud",
+3
+],
+[
+"studen",
+3
+],
+[
+"stounde",
+3
+],
+[
+"bleeuw stounden",
+2
+],
+[
+"sume",
+1
+],
+[
+"stoanst",
+1
+],
+[
+"blieuwe",
+1
+]
+],
+"hbo:5978": [
+[
+"mie siede",
+1
+],
+[
+"bie",
+1
+],
+[
+"mäd",
+1
+]
+],
+"hbo:5982": [
+[
+"wulkenstíepel",
+2
+],
+[
+"fjœurstíepel",
+2
+],
+[
+"pielere",
+1
+]
+],
+"hbo:5983": [
+[
+"ammon",
+2
+]
+],
+"hbo:5999": [
+[
+"piene",
+1
+]
+],
+"hbo:6002": [
+[
+"amalekiter",
+1
+]
+],
+"hbo:6003": [
+[
+"amalekiter",
+1
+]
+],
+"hbo:6010": [
+[
+"dääl",
+2
+]
+],
+"hbo:6016a": [
+[
+"omer",
+1
+]
+],
+"hbo:6018": [
+[
+"omri",
+1
+]
+],
+"hbo:6025": [
+[
+"drœven",
+1
+]
+],
+"hbo:6030": [
+[
+"ontwoudede",
+9
+],
+[
+"ontwoude",
+3
+],
+[
+"ontwoudje",
+1
+],
+[
+"weze",
+1
+],
+[
+"ontwoudet",
+1
+]
+],
+"hbo:6031": [
+[
+"mishondelde",
+1
+],
+[
+"reke",
+1
+],
+[
+"twingen",
+1
+],
+[
+"twoang",
+1
+],
+[
+"miedsoam moakjen",
+1
+]
+],
+"hbo:6031b": [
+[
+"soangen",
+2
+],
+[
+"soang",
+1
+],
+[
+"uurwinnenge",
+1
+],
+[
+"ljudene",
+1
+],
+[
+"sjungen",
+1
+]
+],
+"hbo:6040": [
+[
+"eeländigaid",
+1
+]
+],
+"hbo:6049a": [
+[
+"brange",
+1
+]
+],
+"hbo:6051": [
+[
+"wulken",
+4
+],
+[
+"wulke",
+4
+],
+[
+"wulkenstíepel",
+2
+],
+[
+"ju wulke",
+1
+]
+],
+"hbo:6060": [
+[
+"kätten",
+1
+]
+],
+"hbo:6062": [
+[
+"anak",
+1
+]
+],
+"hbo:6075": [
+[
+"wollen",
+1
+]
+],
+"hbo:6083": [
+[
+"stoaf",
+8
+]
+],
+"hbo:6084a": [
+[
+"ofra",
+2
+]
+],
+"hbo:6086": [
+[
+"boom",
+12
+],
+[
+"holt",
+12
+],
+[
+"bome",
+7
+],
+[
+"fruchtbome",
+1
+],
+[
+"goferholt",
+1
+],
+[
+"akazienholt",
+1
+],
+[
+"stukke holt",
+1
+]
+],
+"hbo:6087a": [
+[
+"died wee",
+1
+],
+[
+"bidrouved",
+1
+]
+],
+"hbo:6089a": [
+[
+"piene",
+1
+]
+],
+"hbo:6093": [
+[
+"piene",
+1
+],
+[
+"moite",
+1
+]
+],
+"hbo:6098": [
+[
+"räid",
+2
+]
+],
+"hbo:6099": [
+[
+"stäärker",
+2
+],
+[
+"mächtiger",
+1
+]
+],
+"hbo:6105": [
+[
+"wuden mächtig",
+1
+]
+],
+"hbo:6106": [
+[
+"been",
+2
+],
+[
+"beente",
+2
+],
+[
+"jusälge",
+2
+],
+[
+"juust",
+1
+]
+],
+"hbo:6113": [
+[
+"lät",
+1
+]
+],
+"hbo:6117": [
+[
+"ferlat",
+1
+]
+],
+"hbo:6118": [
+[
+"wiel",
+1
+]
+],
+"hbo:6119": [
+[
+"fout",
+2
+]
+],
+"hbo:6123": [
+[
+"boont fääst",
+1
+]
+],
+"hbo:6131": [
+[
+"lome moakje",
+1
+]
+],
+"hbo:6135": [
+[
+"ju staf",
+1
+]
+],
+"hbo:6137": [
+[
+"skorpjone",
+1
+]
+],
+"hbo:6153": [
+[
+"eeuwend",
+9
+],
+[
+"eeuwend an",
+1
+]
+],
+"hbo:6157": [
+[
+"fljogen",
+4
+]
+],
+"hbo:6158": [
+[
+"rouk",
+1
+],
+[
+"rouke",
+1
+]
+],
+"hbo:6160": [
+[
+"fäildere",
+2
+],
+[
+"araba",
+1
+]
+],
+"hbo:6172": [
+[
+"bloothaid",
+1
+]
+],
+"hbo:6174": [
+[
+"noakend",
+1
+]
+],
+"hbo:6175": [
+[
+"klouker",
+1
+]
+],
+"hbo:6185": [
+[
+"bäidenloos",
+1
+]
+],
+"hbo:6186": [
+[
+"laide deerap",
+1
+],
+[
+"moakede kloor",
+1
+]
+],
+"hbo:6189": [
+[
+"uunbisníedene",
+1
+]
+],
+"hbo:6190": [
+[
+"foarhuud",
+1
+]
+],
+"hbo:6195": [
+[
+"list",
+1
+]
+],
+"hbo:6212": [
+[
+"ploanten",
+4
+],
+[
+"ploante",
+2
+],
+[
+"gäärs",
+1
+]
+],
+"hbo:6213": [
+[
+"dwo",
+20
+],
+[
+"däin",
+16
+],
+[
+"moakede",
+11
+],
+[
+"diede",
+10
+],
+[
+"died",
+9
+],
+[
+"moakje",
+9
+],
+[
+"dieden",
+7
+],
+[
+"moaked",
+7
+]
+],
+"hbo:6215": [
+[
+"esau",
+20
+]
+],
+"hbo:6218": [
+[
+"tjoonste",
+1
+],
+[
+"tjoonde",
+1
+]
+],
+"hbo:6223": [
+[
+"rieken",
+1
+]
+],
+"hbo:6224": [
+[
+"tjoonde",
+1
+]
+],
+"hbo:6225": [
+[
+"ful rook",
+1
+]
+],
+"hbo:6227": [
+[
+"rook",
+2
+]
+],
+"hbo:6235": [
+[
+"tjoon",
+6
+],
+[
+"tjoondœzend",
+1
+]
+],
+"hbo:6240": [
+[
+"fieftien",
+1
+],
+[
+"twelig",
+1
+],
+[
+"alven",
+1
+],
+[
+"fjautienste",
+1
+],
+[
+"fieuwtienste",
+1
+],
+[
+"alfte",
+1
+],
+[
+"fieftienste",
+1
+]
+],
+"hbo:6242": [
+[
+"twintig",
+3
+],
+[
+"twintigste",
+1
+],
+[
+"twäiuntwintigdœzend",
+1
+],
+[
+"fieuwuntwintigste",
+1
+]
+],
+"hbo:6249": [
+[
+"alfte",
+1
+]
+],
+"hbo:6253": [
+[
+"astarten",
+1
+]
+],
+"hbo:6256": [
+[
+"tied",
+3
+],
+[
+"eeuwend",
+1
+]
+],
+"hbo:6258": [
+[
+"nu",
+26
+]
+],
+"hbo:6279": [
+[
+"biddede",
+1
+],
+[
+"ferheerde",
+1
+],
+[
+"beedjet",
+1
+]
+],
+"hbo:6286": [
+[
+"räimje",
+1
+]
+],
+"hbo:6290": [
+[
+"paran",
+2
+]
+],
+"hbo:6293": [
+[
+"kemen toumäite",
+1
+],
+[
+"umekume",
+1
+],
+[
+"laide",
+1
+]
+],
+"hbo:6297": [
+[
+"lieken",
+2
+]
+],
+"hbo:6307": [
+[
+"paddan aram",
+2
+],
+[
+"ätter wai",
+1
+]
+],
+"hbo:6310": [
+[
+"woud",
+4
+],
+[
+"mule",
+4
+],
+[
+"buppe",
+3
+],
+[
+"snoabel",
+1
+],
+[
+"eet",
+1
+],
+[
+"wät",
+1
+],
+[
+"bruukt",
+1
+],
+[
+"ätter",
+1
+]
+],
+"hbo:6311": [
+[
+"hier",
+1
+]
+],
+"hbo:6318": [
+[
+"potifar",
+1
+]
+],
+"hbo:6327": [
+[
+"ferstraud wäide",
+1
+],
+[
+"ferstraude",
+1
+],
+[
+"ferstraud",
+1
+]
+],
+"hbo:6367": [
+[
+"pi hahirot",
+2
+]
+],
+"hbo:6368": [
+[
+"ääske",
+1
+]
+],
+"hbo:6378": [
+[
+"kruke",
+1
+]
+],
+"hbo:6381": [
+[
+"wundere",
+1
+],
+[
+"sweer",
+1
+]
+],
+"hbo:6382": [
+[
+"wunderräidsmon",
+1
+]
+],
+"hbo:6389": [
+[
+"peleg",
+1
+]
+],
+"hbo:6413": [
+[
+"räddenge",
+1
+],
+[
+"rääst",
+1
+]
+],
+"hbo:6419": [
+[
+"biddede",
+1
+]
+],
+"hbo:6430": [
+[
+"philister",
+11
+]
+],
+"hbo:6435": [
+[
+"nit",
+5
+],
+[
+"dät nit",
+2
+],
+[
+"dät",
+1
+],
+[
+"uurs",
+1
+]
+],
+"hbo:6437": [
+[
+"skaude",
+1
+],
+[
+"ouwoand",
+1
+],
+[
+"gungst",
+1
+],
+[
+"geen",
+1
+]
+],
+"hbo:6438": [
+[
+"houke",
+1
+]
+],
+"hbo:6440": [
+[
+"fóar",
+46
+],
+[
+"ounsicht",
+14
+],
+[
+"äide",
+3
+],
+[
+"ju",
+3
+],
+[
+"fon",
+2
+],
+[
+"häär",
+2
+],
+[
+"uum",
+2
+],
+[
+"truch",
+1
+]
+],
+"hbo:6446": [
+[
+"buntstikkede",
+3
+]
+],
+"hbo:6449": [
+[
+"pisga",
+1
+]
+],
+"hbo:6452": [
+[
+"gunge foarbie",
+1
+],
+[
+"an foarbie geen",
+1
+]
+],
+"hbo:6452a": [
+[
+"wonkje",
+1
+],
+[
+"sproangen",
+1
+]
+],
+"hbo:6453": [
+[
+"pascha",
+2
+]
+],
+"hbo:6458": [
+[
+"hau",
+1
+]
+],
+"hbo:6459": [
+[
+"bíelde",
+1
+]
+],
+"hbo:6470": [
+[
+"uunräästig",
+1
+]
+],
+"hbo:6471": [
+[
+"sogenmoal",
+4
+],
+[
+"moal",
+3
+],
+[
+"nu",
+2
+],
+[
+"twäie moal",
+2
+],
+[
+"twäie",
+2
+],
+[
+"insen",
+2
+]
+],
+"hbo:6484": [
+[
+"troang",
+1
+]
+],
+"hbo:6485": [
+[
+"wisse bisäike",
+2
+],
+[
+"bifälen",
+2
+],
+[
+"bisoachte",
+1
+],
+[
+"sätte ien",
+1
+],
+[
+"sät hiede",
+1
+],
+[
+"täld",
+1
+]
+],
+"hbo:6491": [
+[
+"epen",
+2
+],
+[
+"moakede epen",
+1
+]
+],
+"hbo:6499": [
+[
+"bulle",
+4
+],
+[
+"bullen",
+1
+]
+],
+"hbo:6502": [
+[
+"piram",
+1
+]
+],
+"hbo:6504": [
+[
+"skällen skede",
+1
+]
+],
+"hbo:6509": [
+[
+"wäidet fruchtber",
+3
+],
+[
+"fruchtber",
+3
+],
+[
+"wol fruchtber moakje",
+1
+],
+[
+"fruchtber moakje",
+1
+],
+[
+"wäid fruchtber",
+1
+]
+],
+"hbo:6510": [
+[
+"kíe",
+2
+]
+],
+"hbo:6522": [
+[
+"perisiter",
+2
+]
+],
+"hbo:6524": [
+[
+"kemen",
+1
+]
+],
+"hbo:6529": [
+[
+"fruchte",
+5
+],
+[
+"frucht",
+3
+],
+[
+"fruchtbome",
+1
+],
+[
+"ju frucht",
+1
+]
+],
+"hbo:6531": [
+[
+"meelieden",
+2
+]
+],
+"hbo:6532": [
+[
+"fóarhong",
+1
+]
+],
+"hbo:6539": [
+[
+"persien",
+4
+]
+],
+"hbo:6544": [
+[
+"ou",
+1
+]
+],
+"hbo:6547": [
+[
+"pharao",
+66
+]
+],
+"hbo:6555": [
+[
+"spratten uut",
+1
+]
+],
+"hbo:6561": [
+[
+"laiden ou",
+1
+]
+],
+"hbo:6565": [
+[
+"breken",
+1
+]
+],
+"hbo:6566": [
+[
+"laiden uut",
+1
+]
+],
+"hbo:6571": [
+[
+"riedere",
+4
+]
+],
+"hbo:6572": [
+[
+"wät",
+1
+]
+],
+"hbo:6578": [
+[
+"eufrat",
+1
+]
+],
+"hbo:6584": [
+[
+"nomen ou",
+1
+]
+],
+"hbo:6588": [
+[
+"uurtredengen",
+1
+]
+],
+"hbo:6597": [
+[
+"ineens",
+1
+]
+],
+"hbo:6605": [
+[
+"moakede epen",
+3
+],
+[
+"epen moakede",
+1
+],
+[
+"died epen",
+1
+],
+[
+"ependiede",
+1
+]
+],
+"hbo:6607": [
+[
+"iengoang",
+2
+],
+[
+"dore",
+1
+],
+[
+"fóar iengoang",
+1
+]
+],
+"hbo:6619": [
+[
+"pitom",
+1
+]
+],
+"hbo:6622": [
+[
+"uutläze",
+3
+],
+[
+"uutlaid",
+1
+],
+[
+"hie uutlaid hiede",
+1
+]
+],
+"hbo:6623": [
+[
+"bitjudt",
+1
+]
+],
+"hbo:6629": [
+[
+"skäipe",
+7
+],
+[
+"do skäipe",
+1
+]
+],
+"hbo:6635": [
+[
+"heerskoare",
+4
+],
+[
+"heer",
+2
+]
+],
+"hbo:6651": [
+[
+"fergoaderde",
+1
+]
+],
+"hbo:6654": [
+[
+"siede",
+1
+],
+[
+"nai",
+1
+]
+],
+"hbo:6662": [
+[
+"gjuchtfäidig",
+3
+],
+[
+"gjuchtfäidige",
+1
+]
+],
+"hbo:6663": [
+[
+"gjuchtfäidig moakje",
+1
+]
+],
+"hbo:6666": [
+[
+"gjuchtfäidigaid",
+3
+]
+],
+"hbo:6667a": [
+[
+"zedekia",
+3
+]
+],
+"hbo:6672": [
+[
+"täk",
+1
+]
+],
+"hbo:6672a": [
+[
+"middai",
+3
+]
+],
+"hbo:6677": [
+[
+"hoals",
+4
+],
+[
+"hoalse",
+1
+]
+],
+"hbo:6679": [
+[
+"joage",
+1
+]
+],
+"hbo:6680": [
+[
+"bifälen",
+13
+],
+[
+"bifuul",
+5
+],
+[
+"bifälen hiede",
+4
+],
+[
+"bistoald",
+2
+],
+[
+"iek bifälen hiede",
+1
+],
+[
+"tälle",
+1
+],
+[
+"bifäl",
+1
+],
+[
+"bifele",
+1
+]
+],
+"hbo:6684": [
+[
+"fäästede",
+1
+]
+],
+"hbo:6685": [
+[
+"fäästede",
+1
+]
+],
+"hbo:6696b": [
+[
+"bielde",
+1
+]
+],
+"hbo:6697": [
+[
+"rutse",
+2
+]
+],
+"hbo:6711": [
+[
+"ferspotjen",
+2
+],
+[
+"spottede",
+1
+],
+[
+"fermoakjen",
+1
+]
+],
+"hbo:6718": [
+[
+"wíeld",
+2
+],
+[
+"joage",
+1
+]
+],
+"hbo:6718a": [
+[
+"nerenge",
+1
+]
+],
+"hbo:6718b": [
+[
+"nerenge",
+1
+]
+],
+"hbo:6721": [
+[
+"sidon",
+2
+]
+],
+"hbo:6722": [
+[
+"sidonier",
+1
+]
+],
+"hbo:6738": [
+[
+"skuul",
+1
+]
+],
+"hbo:6742": [
+[
+"rund",
+1
+]
+],
+"hbo:6743": [
+[
+"gluk hiede",
+1
+],
+[
+"gluk liet",
+1
+],
+[
+"glukje",
+1
+],
+[
+"gluk",
+1
+]
+],
+"hbo:6743a": [
+[
+"koom mächtig",
+1
+]
+],
+"hbo:6748": [
+[
+"broadt",
+2
+]
+],
+"hbo:6754": [
+[
+"bíelde",
+3
+]
+],
+"hbo:6757": [
+[
+"skaad dood",
+1
+]
+],
+"hbo:6763": [
+[
+"ribben",
+1
+],
+[
+"ribbe",
+1
+]
+],
+"hbo:6770": [
+[
+"toarst",
+1
+]
+],
+"hbo:6772": [
+[
+"toarst",
+1
+]
+],
+"hbo:6779": [
+[
+"apwoaksen",
+1
+],
+[
+"liet apwoakse",
+1
+],
+[
+"drege",
+1
+],
+[
+"wuuksen",
+1
+]
+],
+"hbo:6790": [
+[
+"zin",
+2
+]
+],
+"hbo:6798": [
+[
+"ferdruged",
+1
+]
+],
+"hbo:6810": [
+[
+"jungste",
+1
+]
+],
+"hbo:6817": [
+[
+"ruup",
+2
+],
+[
+"skreeuwde",
+1
+],
+[
+"skreeuwden",
+1
+],
+[
+"ropst",
+1
+],
+[
+"roupen",
+1
+]
+],
+"hbo:6818": [
+[
+"kloage",
+3
+]
+],
+"hbo:6823": [
+[
+"uurleke",
+1
+]
+],
+"hbo:6835": [
+[
+"ouljekruke",
+3
+]
+],
+"hbo:6845": [
+[
+"ferstoppede",
+1
+],
+[
+"ferstopje",
+1
+]
+],
+"hbo:6852": [
+[
+"wäggunge",
+1
+]
+],
+"hbo:6854": [
+[
+"poagen",
+2
+]
+],
+"hbo:6855": [
+[
+"zippora",
+1
+]
+],
+"hbo:6862a": [
+[
+"fäinde",
+1
+]
+],
+"hbo:6865": [
+[
+"tyrus",
+1
+]
+],
+"hbo:6875": [
+[
+"balsam",
+2
+]
+],
+"hbo:6879": [
+[
+"meloatskenze",
+1
+]
+],
+"hbo:6883": [
+[
+"meloatskenze",
+1
+]
+],
+"hbo:6884": [
+[
+"prouve stale",
+1
+]
+],
+"hbo:6886": [
+[
+"sarepta",
+1
+]
+],
+"hbo:6887": [
+[
+"troang",
+1
+],
+[
+"bœunden",
+1
+],
+[
+"nood",
+1
+]
+],
+"hbo:6888": [
+[
+"zerera",
+1
+]
+],
+"hbo:6891": [
+[
+"zaretan",
+1
+]
+],
+"hbo:6900": [
+[
+"grääf",
+1
+]
+],
+"hbo:6908": [
+[
+"fergoaderde",
+1
+],
+[
+"fergoaderd",
+1
+],
+[
+"ruup touhope",
+1
+]
+],
+"hbo:6912": [
+[
+"bigrœven",
+1
+],
+[
+"bigreeuwen",
+1
+],
+[
+"wuud bigreeuwen",
+1
+]
+],
+"hbo:6913": [
+[
+"greve",
+1
+],
+[
+"grääf",
+1
+]
+],
+"hbo:6915": [
+[
+"bukkede sik deel",
+1
+],
+[
+"bukkeden sik",
+1
+],
+[
+"bukkede",
+1
+]
+],
+"hbo:6918": [
+[
+"helig",
+1
+]
+],
+"hbo:6921": [
+[
+"aastewíend",
+4
+]
+],
+"hbo:6924": [
+[
+"aaste",
+4
+]
+],
+"hbo:6939": [
+[
+"kidron",
+1
+]
+],
+"hbo:6942": [
+[
+"heligede",
+1
+],
+[
+"helig hoalst",
+1
+],
+[
+"heligjen",
+1
+],
+[
+"heliged",
+1
+],
+[
+"rain moaked",
+1
+]
+],
+"hbo:6944": [
+[
+"helige",
+1
+]
+],
+"hbo:6945": [
+[
+"tämpelhœurere",
+1
+]
+],
+"hbo:6946": [
+[
+"kadesch",
+2
+]
+],
+"hbo:6950": [
+[
+"kemen touhope",
+1
+],
+[
+"fergoaderde",
+1
+],
+[
+"fergoaderje",
+1
+],
+[
+"ruup touhope",
+1
+]
+],
+"hbo:6951": [
+[
+"meente",
+2
+],
+[
+"fergoaderenge",
+2
+],
+[
+"skoar",
+1
+]
+],
+"hbo:6960a": [
+[
+"skäl sik fergoaderje",
+1
+]
+],
+"hbo:6963": [
+[
+"stämme",
+23
+],
+[
+"grummel",
+4
+],
+[
+"kloang",
+3
+],
+[
+"geluud",
+2
+],
+[
+"dät huuljen",
+1
+],
+[
+"luud",
+1
+],
+[
+"skreeuwen",
+1
+],
+[
+"is geluud",
+1
+]
+],
+"hbo:6965": [
+[
+"stuud ap",
+6
+],
+[
+"wol apgjuchte",
+5
+],
+[
+"stound ap",
+4
+],
+[
+"briek ap",
+2
+],
+[
+"koom ap",
+2
+],
+[
+"apwoakje",
+2
+],
+[
+"apgjucht häbe",
+1
+],
+[
+"kemen",
+1
+]
+],
+"hbo:6967": [
+[
+"hachte",
+1
+],
+[
+"hoog",
+1
+]
+],
+"hbo:6973": [
+[
+"kregen skrik",
+1
+]
+],
+"hbo:6975": [
+[
+"toudene",
+1
+]
+],
+"hbo:6996": [
+[
+"jungste",
+2
+],
+[
+"litje",
+1
+],
+[
+"littik",
+1
+]
+],
+"hbo:6996a": [
+[
+"litjeste",
+3
+],
+[
+"litje",
+2
+],
+[
+"jungste",
+1
+]
+],
+"hbo:6999": [
+[
+"ferbaanje",
+1
+],
+[
+"rookoffer waitoureken",
+1
+]
+],
+"hbo:7004": [
+[
+"rookofferoalter",
+1
+],
+[
+"wäirook",
+1
+]
+],
+"hbo:7019": [
+[
+"sœmer",
+1
+]
+],
+"hbo:7023": [
+[
+"mœre",
+1
+]
+],
+"hbo:7028": [
+[
+"kischon",
+1
+]
+],
+"hbo:7043": [
+[
+"wäg waas",
+2
+],
+[
+"ferflouke",
+1
+],
+[
+"ferfloukt",
+1
+],
+[
+"wuud feroachted",
+1
+],
+[
+"iek feroachted",
+1
+],
+[
+"moake lichter",
+1
+],
+[
+"genoug",
+1
+],
+[
+"ferníederd",
+1
+]
+],
+"hbo:7045": [
+[
+"flouk",
+1
+]
+],
+"hbo:7049": [
+[
+"slingerde",
+1
+]
+],
+"hbo:7050": [
+[
+"slinger",
+1
+]
+],
+"hbo:7058": [
+[
+"meel",
+3
+]
+],
+"hbo:7062": [
+[
+"riekelk",
+1
+]
+],
+"hbo:7064": [
+[
+"ruume",
+1
+]
+],
+"hbo:7065": [
+[
+"ougunstig",
+1
+],
+[
+"wieren skeluunsk",
+1
+]
+],
+"hbo:7068": [
+[
+"iever",
+1
+]
+],
+"hbo:7069": [
+[
+"kopede",
+1
+]
+],
+"hbo:7069a": [
+[
+"skäpper",
+1
+]
+],
+"hbo:7070": [
+[
+"hoolm",
+1
+]
+],
+"hbo:7075": [
+[
+"heerde",
+1
+]
+],
+"hbo:7093": [
+[
+"eende",
+3
+],
+[
+"ätter",
+3
+]
+],
+"hbo:7097": [
+[
+"ätter",
+2
+],
+[
+"kaante",
+1
+],
+[
+"eende",
+1
+]
+],
+"hbo:7105": [
+[
+"aden",
+3
+]
+],
+"hbo:7107": [
+[
+"grimmig",
+1
+]
+],
+"hbo:7120": [
+[
+"koold",
+1
+]
+],
+"hbo:7121": [
+[
+"ruup",
+11
+],
+[
+"roate",
+10
+],
+[
+"namde",
+5
+],
+[
+"hat",
+3
+],
+[
+"liet roupe",
+3
+],
+[
+"rupen",
+3
+],
+[
+"skäl hete",
+2
+],
+[
+"ruup tou",
+2
+]
+],
+"hbo:7122": [
+[
+"toumäite",
+9
+],
+[
+"kumt",
+1
+],
+[
+"kemen",
+1
+]
+],
+"hbo:7126": [
+[
+"koom",
+2
+],
+[
+"nai",
+1
+],
+[
+"kum",
+1
+],
+[
+"naier koom",
+1
+],
+[
+"kume",
+1
+],
+[
+"offert",
+1
+],
+[
+"offerje",
+1
+],
+[
+"nai koom",
+1
+]
+],
+"hbo:7130": [
+[
+"midde",
+4
+],
+[
+"midden",
+2
+],
+[
+"moank",
+1
+],
+[
+"lieuw",
+1
+],
+[
+"binnen",
+1
+],
+[
+"uut",
+1
+],
+[
+"under",
+1
+],
+[
+"binnerste",
+1
+]
+],
+"hbo:7133": [
+[
+"tonkoffer",
+1
+],
+[
+"offer",
+1
+]
+],
+"hbo:7136": [
+[
+"geskäin",
+1
+]
+],
+"hbo:7138": [
+[
+"nai",
+2
+],
+[
+"naier",
+1
+],
+[
+"noabere",
+1
+]
+],
+"hbo:7157": [
+[
+"kirjat jearim",
+1
+]
+],
+"hbo:7160": [
+[
+"stroalde",
+1
+]
+],
+"hbo:7161": [
+[
+"houdene",
+2
+],
+[
+"hoorn",
+2
+],
+[
+"hoorne",
+1
+]
+],
+"hbo:7165": [
+[
+"hoaken",
+1
+]
+],
+"hbo:7167": [
+[
+"ouriete",
+3
+],
+[
+"reet kuut",
+1
+],
+[
+"reten ap",
+1
+]
+],
+"hbo:7175": [
+[
+"plaanken",
+1
+]
+],
+"hbo:7182": [
+[
+"oachtede",
+1
+]
+],
+"hbo:7185": [
+[
+"ferhädje",
+1
+],
+[
+"stœur",
+1
+]
+],
+"hbo:7186": [
+[
+"frjœundelk",
+2
+],
+[
+"stäärke",
+1
+],
+[
+"stieuwkoppede",
+1
+],
+[
+"hädden",
+1
+],
+[
+"hädde",
+1
+]
+],
+"hbo:7197": [
+[
+"goaderje",
+1
+]
+],
+"hbo:7198": [
+[
+"rienboge",
+3
+],
+[
+"boge",
+2
+],
+[
+"bogeskutten",
+1
+]
+],
+"hbo:7199": [
+[
+"boge",
+1
+]
+],
+"hbo:7200": [
+[
+"saag",
+38
+],
+[
+"sjo",
+26
+],
+[
+"sjoon",
+12
+],
+[
+"ferskeen",
+5
+],
+[
+"segen",
+5
+],
+[
+"skaude",
+2
+],
+[
+"wieze",
+2
+],
+[
+"sjugt",
+2
+]
+],
+"hbo:7210": [
+[
+"uutsjoon",
+1
+]
+],
+"hbo:7218": [
+[
+"spitse",
+4
+],
+[
+"kop",
+3
+],
+[
+"skoare",
+2
+],
+[
+"upperste",
+1
+],
+[
+"haudljude",
+1
+],
+[
+"bigin",
+1
+],
+[
+"haud",
+1
+]
+],
+"hbo:7223": [
+[
+"eerste",
+7
+]
+],
+"hbo:7225": [
+[
+"bigin",
+1
+]
+],
+"hbo:7227": [
+[
+"fœul",
+8
+],
+[
+"genoug",
+2
+],
+[
+"moor",
+2
+],
+[
+"loange",
+2
+],
+[
+"groot",
+1
+],
+[
+"ooldste",
+1
+],
+[
+"gratter",
+1
+],
+[
+"tou fœul",
+1
+]
+],
+"hbo:7227a": [
+[
+"haudmon",
+1
+]
+],
+"hbo:7230": [
+[
+"fœul",
+2
+],
+[
+"uurfloud",
+1
+]
+],
+"hbo:7231": [
+[
+"fœul wäiden",
+1
+]
+],
+"hbo:7233": [
+[
+"tjoondœzende",
+2
+]
+],
+"hbo:7235": [
+[
+"wäidet fœul",
+3
+],
+[
+"skällen fœul wäide",
+1
+],
+[
+"wol gratter moakje",
+1
+],
+[
+"wuuks",
+1
+],
+[
+"fœul wäide",
+1
+],
+[
+"wol moakje",
+1
+],
+[
+"wol fœul moakje",
+1
+],
+[
+"fœul moakje",
+1
+]
+],
+"hbo:7235a": [
+[
+"skjote",
+1
+]
+],
+"hbo:7235b": [
+[
+"groot",
+1
+]
+],
+"hbo:7242": [
+[
+"kätte",
+1
+]
+],
+"hbo:7251": [
+[
+"fjauerkantig",
+1
+]
+],
+"hbo:7259": [
+[
+"rebekka",
+9
+]
+],
+"hbo:7270": [
+[
+"ferkannere",
+7
+],
+[
+"anskaud",
+1
+]
+],
+"hbo:7272": [
+[
+"fäite",
+3
+],
+[
+"fout",
+1
+]
+],
+"hbo:7273": [
+[
+"fout",
+1
+]
+],
+"hbo:7275": [
+[
+"stenigjen",
+1
+],
+[
+"stenigeden",
+1
+]
+],
+"hbo:7287": [
+[
+"skällen heerskje",
+1
+],
+[
+"heerskjet",
+1
+]
+],
+"hbo:7291": [
+[
+"ferfoulgeden",
+4
+]
+],
+"hbo:7306a": [
+[
+"rook",
+2
+]
+],
+"hbo:7307": [
+[
+"jeest",
+5
+],
+[
+"aastewíend",
+3
+],
+[
+"omme",
+2
+],
+[
+"koold",
+1
+]
+],
+"hbo:7311": [
+[
+"tilde ap",
+2
+],
+[
+"swieuwede",
+1
+],
+[
+"til ap",
+1
+],
+[
+"ferhoogje",
+1
+]
+],
+"hbo:7321": [
+[
+"skreeuwde",
+2
+],
+[
+"skreeuwet",
+1
+],
+[
+"ruup luud",
+1
+],
+[
+"jubelde",
+1
+]
+],
+"hbo:7323": [
+[
+"ron",
+2
+],
+[
+"hoalden gau",
+1
+]
+],
+"hbo:7330": [
+[
+"meger",
+1
+]
+],
+"hbo:7339": [
+[
+"sträite",
+1
+]
+],
+"hbo:7341": [
+[
+"bratte",
+1
+],
+[
+"breed",
+1
+]
+],
+"hbo:7342": [
+[
+"wíed",
+1
+]
+],
+"hbo:7343": [
+[
+"rahab",
+2
+]
+],
+"hbo:7346": [
+[
+"rehabeam",
+7
+]
+],
+"hbo:7347": [
+[
+"määlne",
+1
+]
+],
+"hbo:7350": [
+[
+"wíeden",
+3
+],
+[
+"fíer wäg",
+1
+],
+[
+"wiet",
+1
+]
+],
+"hbo:7354": [
+[
+"rahel",
+9
+]
+],
+"hbo:7356": [
+[
+"meelieden",
+1
+]
+],
+"hbo:7358": [
+[
+"lieuw",
+1
+]
+],
+"hbo:7363": [
+[
+"swieuwede",
+1
+]
+],
+"hbo:7364": [
+[
+"waaske",
+2
+],
+[
+"wuusk",
+1
+],
+[
+"waaskede",
+1
+]
+],
+"hbo:7368": [
+[
+"wied wäg",
+1
+],
+[
+"wiet",
+1
+]
+],
+"hbo:7378": [
+[
+"strieden",
+3
+],
+[
+"striedet",
+1
+],
+[
+"stridt",
+1
+]
+],
+"hbo:7381": [
+[
+"ruuk",
+5
+]
+],
+"hbo:7386": [
+[
+"loos",
+1
+],
+[
+"loze",
+1
+]
+],
+"hbo:7392": [
+[
+"riedere",
+2
+],
+[
+"liet foare",
+1
+]
+],
+"hbo:7393": [
+[
+"woaine",
+6
+],
+[
+"woain",
+1
+]
+],
+"hbo:7399": [
+[
+"fermœgen",
+4
+]
+],
+"hbo:7408": [
+[
+"kriegen hiede",
+2
+],
+[
+"fergoaderd hieden",
+1
+],
+[
+"kriegen",
+1
+]
+],
+"hbo:7411": [
+[
+"smíeten",
+2
+]
+],
+"hbo:7414": [
+[
+"rama",
+1
+]
+],
+"hbo:7420": [
+[
+"spere",
+1
+]
+],
+"hbo:7430": [
+[
+"krjupe",
+4
+],
+[
+"krjupt",
+1
+]
+],
+"hbo:7431": [
+[
+"krjopende díerte",
+7
+],
+[
+"krjupt",
+1
+]
+],
+"hbo:7451": [
+[
+"kwood",
+8
+],
+[
+"kwode",
+3
+],
+[
+"wíeld",
+1
+],
+[
+"eeländige",
+1
+],
+[
+"eeländigaid",
+1
+],
+[
+"dät kwode",
+1
+]
+],
+"hbo:7451b": [
+[
+"lälkigaid",
+1
+],
+[
+"wíeld",
+1
+],
+[
+"uungluk",
+1
+],
+[
+"kwodes",
+1
+]
+],
+"hbo:7452": [
+[
+"skreeuwden",
+1
+]
+],
+"hbo:7453": [
+[
+"naiste",
+4
+],
+[
+"frjœund",
+2
+],
+[
+"noaber",
+2
+],
+[
+"uur",
+1
+]
+],
+"hbo:7456": [
+[
+"hunger hiede",
+1
+]
+],
+"hbo:7458": [
+[
+"hungersnood",
+8
+],
+[
+"hunger",
+1
+]
+],
+"hbo:7459": [
+[
+"hunger",
+1
+]
+],
+"hbo:7462": [
+[
+"häiden",
+1
+],
+[
+"häide skäipe",
+1
+],
+[
+"frieten",
+1
+],
+[
+"häider",
+1
+],
+[
+"weedje",
+1
+]
+],
+"hbo:7466": [
+[
+"regu",
+1
+]
+],
+"hbo:7473": [
+[
+"häidere",
+1
+]
+],
+"hbo:7486": [
+[
+"ramses",
+3
+]
+],
+"hbo:7489": [
+[
+"uungjucht däin",
+2
+],
+[
+"waas kwood",
+2
+],
+[
+"waas leed",
+1
+],
+[
+"skäl leed weze",
+1
+]
+],
+"hbo:7495": [
+[
+"heeld",
+1
+]
+],
+"hbo:7503": [
+[
+"fale läite",
+1
+],
+[
+"ferläit",
+1
+]
+],
+"hbo:7504": [
+[
+"swäk",
+1
+]
+],
+"hbo:7508": [
+[
+"refidim",
+2
+]
+],
+"hbo:7521": [
+[
+"frjœundelk hääst apnœmen",
+1
+]
+],
+"hbo:7523": [
+[
+"doodje",
+1
+]
+],
+"hbo:7533": [
+[
+"stieten sik",
+1
+]
+],
+"hbo:7534": [
+[
+"swäkke",
+1
+]
+],
+"hbo:7535": [
+[
+"bloot",
+2
+],
+[
+"man",
+1
+],
+[
+"daach",
+1
+]
+],
+"hbo:7549": [
+[
+"hemelstält",
+9
+]
+],
+"hbo:7563": [
+[
+"skeeldig",
+1
+],
+[
+"godloze",
+1
+]
+],
+"hbo:7578a": [
+[
+"do",
+1
+]
+],
+"hbo:7585": [
+[
+"underwareld",
+1
+]
+],
+"hbo:7586": [
+[
+"saul",
+12
+]
+],
+"hbo:7592": [
+[
+"fräigeden",
+2
+],
+[
+"fräigede",
+1
+],
+[
+"roaten",
+1
+],
+[
+"fräiged",
+1
+]
+],
+"hbo:7604": [
+[
+"uurblíeuwen",
+3
+],
+[
+"bleeuw uur",
+2
+],
+[
+"uurläiten",
+1
+],
+[
+"lieten uur",
+1
+],
+[
+"bleeuwen uur",
+1
+]
+],
+"hbo:7611": [
+[
+"rääst",
+1
+]
+],
+"hbo:7617": [
+[
+"fout broacht",
+1
+]
+],
+"hbo:7620": [
+[
+"wieke",
+2
+]
+],
+"hbo:7626": [
+[
+"stom",
+3
+],
+[
+"stomme",
+2
+]
+],
+"hbo:7628": [
+[
+"gefangene",
+1
+],
+[
+"fangenskup",
+1
+]
+],
+"hbo:7637": [
+[
+"sogende",
+10
+]
+],
+"hbo:7641": [
+[
+"íeren",
+6
+]
+],
+"hbo:7646": [
+[
+"sääd",
+1
+],
+[
+"sääd wäide",
+1
+]
+],
+"hbo:7647": [
+[
+"uurfloud",
+4
+]
+],
+"hbo:7648": [
+[
+"sääd",
+1
+]
+],
+"hbo:7649": [
+[
+"sääd",
+2
+]
+],
+"hbo:7650": [
+[
+"swädden",
+11
+],
+[
+"häbe swädden",
+1
+],
+[
+"wol swere läite",
+1
+],
+[
+"swere",
+1
+],
+[
+"swœur",
+1
+],
+[
+"liet swere",
+1
+],
+[
+"swœren",
+1
+]
+],
+"hbo:7651": [
+[
+"sogen",
+21
+],
+[
+"sogenmoal",
+4
+],
+[
+"eendœzendsogenhunderd",
+1
+]
+],
+"hbo:7655": [
+[
+"sogen",
+1
+]
+],
+"hbo:7665": [
+[
+"sluug kuut",
+1
+],
+[
+"stukkenbreken",
+1
+],
+[
+"slugen stukken",
+1
+]
+],
+"hbo:7666": [
+[
+"koopjen",
+3
+],
+[
+"koardel koopjen",
+2
+],
+[
+"ferkopede",
+1
+]
+],
+"hbo:7668": [
+[
+"koardel",
+2
+]
+],
+"hbo:7673": [
+[
+"räästede sik",
+2
+],
+[
+"skällen fersoorje",
+1
+]
+],
+"hbo:7676": [
+[
+"sabbatdai",
+1
+],
+[
+"sabbat",
+1
+]
+],
+"hbo:7703": [
+[
+"fernäild",
+1
+]
+],
+"hbo:7704": [
+[
+"fäild",
+12
+],
+[
+"wíelde",
+1
+],
+[
+"fäildere",
+1
+]
+],
+"hbo:7706": [
+[
+"almächtige",
+3
+]
+],
+"hbo:7710": [
+[
+"fersoord",
+1
+]
+],
+"hbo:7716": [
+[
+"loum",
+6
+],
+[
+"dät loum",
+1
+],
+[
+"skäip",
+1
+]
+],
+"hbo:7720": [
+[
+"síeroat",
+1
+]
+],
+"hbo:7723": [
+[
+"umesunst",
+2
+]
+],
+"hbo:7725": [
+[
+"koom wierume",
+5
+],
+[
+"wierume luke",
+3
+],
+[
+"kemen wierume",
+2
+],
+[
+"wierumekíere",
+2
+],
+[
+"kíerden wierume",
+2
+],
+[
+"geen wier",
+2
+],
+[
+"wierumekíerst",
+1
+],
+[
+"skääst wier wäide",
+1
+]
+],
+"hbo:7752": [
+[
+"giesele",
+1
+]
+],
+"hbo:7760": [
+[
+"laide",
+8
+],
+[
+"sätte",
+3
+],
+[
+"moakje",
+3
+],
+[
+"moaked",
+3
+],
+[
+"läze",
+2
+],
+[
+"lai",
+2
+],
+[
+"skääst sätte",
+1
+],
+[
+"wol moakje",
+1
+]
+],
+"hbo:7775": [
+[
+"kloage",
+1
+]
+],
+"hbo:7779": [
+[
+"skäl kuuttrappelje",
+1
+],
+[
+"skääst stäke",
+1
+]
+],
+"hbo:7782": [
+[
+"bazune",
+13
+]
+],
+"hbo:7793": [
+[
+"schur",
+1
+]
+],
+"hbo:7794": [
+[
+"okse",
+2
+]
+],
+"hbo:7812a": [
+[
+"smieten deel",
+3
+],
+[
+"bedede oun",
+2
+],
+[
+"skällen deelsmiete",
+2
+],
+[
+"smieten sik deel",
+2
+],
+[
+"ounbeded",
+2
+],
+[
+"bukkeden deel",
+2
+],
+[
+"ounbeedje",
+1
+],
+[
+"deelsmiete",
+1
+]
+],
+"hbo:7819": [
+[
+"sloachtje",
+2
+],
+[
+"sloachtjen",
+1
+],
+[
+"sloachteden",
+1
+],
+[
+"sloachted",
+1
+],
+[
+"dodede",
+1
+],
+[
+"sloachteden ou",
+1
+]
+],
+"hbo:7822": [
+[
+"swälle",
+3
+]
+],
+"hbo:7832": [
+[
+"raiedons",
+1
+]
+],
+"hbo:7837": [
+[
+"griesljoacht",
+1
+]
+],
+"hbo:7843": [
+[
+"fernäilen",
+4
+],
+[
+"wol fernäile",
+1
+],
+[
+"fernäild",
+1
+],
+[
+"ferdœurven",
+1
+],
+[
+"dieden kwodes",
+1
+],
+[
+"fernäilden",
+1
+]
+],
+"hbo:7848": [
+[
+"akazienholt",
+1
+]
+],
+"hbo:7851": [
+[
+"schittim",
+1
+]
+],
+"hbo:7852": [
+[
+"hoatede",
+1
+]
+],
+"hbo:7860": [
+[
+"upperste",
+1
+],
+[
+"amtsljude",
+1
+]
+],
+"hbo:7872": [
+[
+"oolde",
+1
+]
+],
+"hbo:7873": [
+[
+"wäggeen",
+1
+]
+],
+"hbo:7879": [
+[
+"toachten",
+1
+]
+],
+"hbo:7880": [
+[
+"busk",
+1
+],
+[
+"buske",
+1
+]
+],
+"hbo:7891": [
+[
+"soangen",
+1
+],
+[
+"sjunge",
+1
+],
+[
+"sjunget",
+1
+],
+[
+"sjungen",
+1
+]
+],
+"hbo:7892a": [
+[
+"läid",
+1
+]
+],
+"hbo:7896": [
+[
+"wol sätte",
+1
+]
+],
+"hbo:7901": [
+[
+"släip",
+2
+],
+[
+"släipen",
+2
+],
+[
+"sliep",
+2
+],
+[
+"uurnoachteden",
+1
+],
+[
+"iensliepen",
+1
+],
+[
+"ienslíepen",
+1
+],
+[
+"sliep ien",
+1
+]
+],
+"hbo:7911": [
+[
+"wädt ferjeten",
+1
+]
+],
+"hbo:7919": [
+[
+"klouk wäide",
+1
+],
+[
+"lukt",
+1
+]
+],
+"hbo:7925": [
+[
+"stuud ädder ap",
+2
+],
+[
+"ädder stuud ap",
+1
+],
+[
+"studen ädder ap",
+1
+],
+[
+"studen ap",
+1
+],
+[
+"altied wier",
+1
+]
+],
+"hbo:7926": [
+[
+"skuldere",
+3
+]
+],
+"hbo:7927a": [
+[
+"sichem",
+6
+]
+],
+"hbo:7931": [
+[
+"sätte",
+1
+],
+[
+"woonje",
+1
+],
+[
+"bleeuw stounde",
+1
+],
+[
+"woonje läite",
+1
+]
+],
+"hbo:7934": [
+[
+"naiste",
+1
+]
+],
+"hbo:7939": [
+[
+"loon",
+2
+]
+],
+"hbo:7958": [
+[
+"kwatele",
+1
+]
+],
+"hbo:7965": [
+[
+"free",
+4
+],
+[
+"goud",
+2
+],
+[
+"frjœundelk",
+1
+],
+[
+"goud gungt",
+1
+],
+[
+"geen",
+1
+]
+],
+"hbo:7969": [
+[
+"trjo",
+10
+],
+[
+"träi",
+4
+],
+[
+"trjohunderd",
+3
+]
+],
+"hbo:7970": [
+[
+"trietig",
+4
+]
+],
+"hbo:7971": [
+[
+"seende",
+22
+],
+[
+"soant",
+9
+],
+[
+"soante",
+6
+],
+[
+"liet fljoge",
+4
+],
+[
+"gunge läite",
+4
+],
+[
+"soante wai",
+3
+],
+[
+"sträkte uut",
+3
+],
+[
+"gunge lät",
+3
+]
+],
+"hbo:7972": [
+[
+"soant",
+1
+]
+],
+"hbo:7974": [
+[
+"schelach",
+2
+]
+],
+"hbo:7979": [
+[
+"disk",
+1
+]
+],
+"hbo:7989": [
+[
+"loundfoogd",
+1
+]
+],
+"hbo:7991": [
+[
+"upperste",
+1
+]
+],
+"hbo:7991b": [
+[
+"harpen",
+1
+]
+],
+"hbo:7992": [
+[
+"träde",
+5
+]
+],
+"hbo:7993": [
+[
+"smeet",
+4
+],
+[
+"smiete",
+2
+],
+[
+"laide",
+1
+],
+[
+"smeten",
+1
+],
+[
+"smiet",
+1
+],
+[
+"wäg smeet",
+1
+],
+[
+"smieten",
+1
+]
+],
+"hbo:7998": [
+[
+"bute",
+1
+]
+],
+"hbo:7999": [
+[
+"free moaked",
+1
+],
+[
+"wuud kloor",
+1
+]
+],
+"hbo:8002": [
+[
+"tonkoffere",
+1
+],
+[
+"tonkoffer",
+1
+]
+],
+"hbo:8003": [
+[
+"heel",
+2
+]
+],
+"hbo:8004": [
+[
+"salem",
+1
+]
+],
+"hbo:8010": [
+[
+"salomo",
+5
+]
+],
+"hbo:8025": [
+[
+"luk",
+1
+]
+],
+"hbo:8027": [
+[
+"dwooët träde moal",
+1
+],
+[
+"dieden träde moal",
+1
+]
+],
+"hbo:8032": [
+[
+"eer",
+1
+]
+],
+"hbo:8033": [
+[
+"deer",
+27
+],
+[
+"deeruut",
+2
+],
+[
+"sunt",
+1
+],
+[
+"ounkumst",
+1
+],
+[
+"deerap",
+1
+]
+],
+"hbo:8034": [
+[
+"nome",
+32
+],
+[
+"dän nome",
+3
+]
+],
+"hbo:8035": [
+[
+"sem",
+3
+]
+],
+"hbo:8040": [
+[
+"linke",
+2
+]
+],
+"hbo:8050": [
+[
+"samuel",
+8
+]
+],
+"hbo:8055": [
+[
+"bliede",
+1
+]
+],
+"hbo:8057": [
+[
+"bliedskup",
+1
+]
+],
+"hbo:8064": [
+[
+"hemel",
+33
+],
+[
+"dän hemel",
+1
+],
+[
+"lucht",
+1
+]
+],
+"hbo:8066": [
+[
+"oachte",
+1
+]
+],
+"hbo:8071": [
+[
+"klodere",
+3
+],
+[
+"moantel",
+1
+]
+],
+"hbo:8081": [
+[
+"oulje",
+5
+],
+[
+"ouljekruke",
+2
+],
+[
+"soolvoulje",
+1
+]
+],
+"hbo:8082": [
+[
+"riek",
+1
+]
+],
+"hbo:8083": [
+[
+"oacht",
+1
+]
+],
+"hbo:8084": [
+[
+"hunderdtachentigdœzend",
+1
+]
+],
+"hbo:8085": [
+[
+"heerde",
+12
+],
+[
+"here",
+12
+],
+[
+"heerd",
+9
+],
+[
+"heerden",
+8
+],
+[
+"häbe heerd",
+2
+],
+[
+"lustere",
+2
+],
+[
+"heerst",
+2
+],
+[
+"heerd hääst",
+1
+]
+],
+"hbo:8088": [
+[
+"ruum",
+1
+]
+],
+"hbo:8089": [
+[
+"ruum",
+1
+]
+],
+"hbo:8095": [
+[
+"simeon",
+1
+]
+],
+"hbo:8098": [
+[
+"schemaja",
+1
+]
+],
+"hbo:8104": [
+[
+"hoolde",
+6
+],
+[
+"hoold",
+2
+],
+[
+"biwoarjen",
+1
+],
+[
+"skääst hoolde",
+1
+],
+[
+"hoolde fääst",
+1
+],
+[
+"luk",
+1
+],
+[
+"hoolden",
+1
+],
+[
+"postene",
+1
+]
+],
+"hbo:8111": [
+[
+"samaria",
+6
+]
+],
+"hbo:8121": [
+[
+"sunne",
+4
+]
+],
+"hbo:8130": [
+[
+"hoateden",
+3
+],
+[
+"fäinde",
+1
+]
+],
+"hbo:8138a": [
+[
+"kemen is",
+1
+],
+[
+"dwooët insen",
+1
+],
+[
+"dieden insen",
+1
+]
+],
+"hbo:8141": [
+[
+"jíer",
+46
+],
+[
+"jíere",
+3
+],
+[
+"aan jíer",
+2
+],
+[
+"twäin jíer",
+1
+],
+[
+"two jíer",
+1
+]
+],
+"hbo:8145": [
+[
+"twäide",
+7
+],
+[
+"twäide moal",
+1
+]
+],
+"hbo:8147": [
+[
+"twäin",
+10
+],
+[
+"two",
+5
+],
+[
+"bee",
+4
+],
+[
+"jädden twäin",
+2
+],
+[
+"twelig",
+1
+],
+[
+"do bee",
+1
+],
+[
+"twäiuntwintigdœzend",
+1
+],
+[
+"twäide",
+1
+]
+],
+"hbo:8152": [
+[
+"sinear",
+1
+]
+],
+"hbo:8154": [
+[
+"rovere",
+2
+]
+],
+"hbo:8155": [
+[
+"bute nœmen",
+1
+]
+],
+"hbo:8159": [
+[
+"here",
+1
+]
+],
+"hbo:8163": [
+[
+"ruug",
+1
+]
+],
+"hbo:8163a": [
+[
+"buk",
+1
+]
+],
+"hbo:8179": [
+[
+"poute",
+1
+],
+[
+"pouten",
+1
+],
+[
+"woaterpoute",
+1
+]
+],
+"hbo:8181": [
+[
+"híere",
+1
+]
+],
+"hbo:8184": [
+[
+"jäärstenbrood",
+1
+]
+],
+"hbo:8193": [
+[
+"toal",
+5
+],
+[
+"seestround",
+1
+],
+[
+"an",
+1
+],
+[
+"ouger",
+1
+],
+[
+"gebied",
+1
+]
+],
+"hbo:8198": [
+[
+"fauene",
+5
+],
+[
+"fauenen",
+1
+],
+[
+"sklovinne",
+1
+]
+],
+"hbo:8199": [
+[
+"gjuchtere",
+4
+],
+[
+"gjuchter",
+3
+],
+[
+"skäl gjuchte",
+1
+],
+[
+"gjuchtjen",
+1
+]
+],
+"hbo:8201": [
+[
+"uurdele",
+1
+],
+[
+"gjucht",
+1
+]
+],
+"hbo:8210": [
+[
+"floot",
+1
+]
+],
+"hbo:8242": [
+[
+"trœurwäiden",
+1
+],
+[
+"säk",
+1
+],
+[
+"säkke",
+1
+]
+],
+"hbo:8247": [
+[
+"mandele",
+1
+]
+],
+"hbo:8248": [
+[
+"roate drinken",
+1
+],
+[
+"liet drinke",
+1
+],
+[
+"drinke läite",
+1
+]
+],
+"hbo:8267": [
+[
+"lainhaftige",
+1
+],
+[
+"falske",
+1
+]
+],
+"hbo:8269": [
+[
+"upperste",
+6
+],
+[
+"haudmon",
+1
+],
+[
+"heersker",
+1
+]
+],
+"hbo:8283": [
+[
+"sara",
+10
+]
+],
+"hbo:8286": [
+[
+"serug",
+1
+]
+],
+"hbo:8297": [
+[
+"sarai",
+10
+]
+],
+"hbo:8313": [
+[
+"ferbaanje",
+2
+],
+[
+"ferbaande",
+2
+]
+],
+"hbo:8317": [
+[
+"wimmelje",
+2
+],
+[
+"skäl wimmelje",
+1
+],
+[
+"wuden fœul",
+1
+]
+],
+"hbo:8334": [
+[
+"tjoonde",
+1
+]
+],
+"hbo:8336": [
+[
+"linnen",
+1
+]
+],
+"hbo:8337": [
+[
+"säks",
+3
+],
+[
+"säkshunderddœzend",
+1
+],
+[
+"säkshunderd",
+1
+]
+],
+"hbo:8345": [
+[
+"säkste",
+2
+]
+],
+"hbo:8354": [
+[
+"drinke",
+3
+],
+[
+"droank",
+3
+],
+[
+"drinken",
+2
+]
+],
+"hbo:8378": [
+[
+"flug",
+1
+]
+],
+"hbo:8380": [
+[
+"twillinge",
+1
+]
+],
+"hbo:8384": [
+[
+"fiegenboom",
+1
+]
+],
+"hbo:8389": [
+[
+"staalte",
+1
+],
+[
+"eeländige",
+1
+]
+],
+"hbo:8392": [
+[
+"äärke",
+22
+],
+[
+"kœrig",
+2
+]
+],
+"hbo:8403": [
+[
+"uurbíelde",
+2
+]
+],
+"hbo:8414": [
+[
+"sunder staalte",
+1
+]
+],
+"hbo:8415": [
+[
+"japte",
+1
+],
+[
+"kwällen",
+1
+]
+],
+"hbo:8432": [
+[
+"midden",
+11
+],
+[
+"midde",
+3
+],
+[
+"in",
+2
+],
+[
+"ju midde",
+1
+],
+[
+"moank",
+1
+],
+[
+"mäd",
+1
+],
+[
+"uut middel",
+1
+],
+[
+"deer",
+1
+]
+],
+"hbo:8446": [
+[
+"anskaud",
+4
+],
+[
+"antouskaujen",
+3
+],
+[
+"säiken",
+1
+],
+[
+"anskauje",
+1
+]
+],
+"hbo:8451": [
+[
+"wätte",
+5
+],
+[
+"gebod",
+1
+]
+],
+"hbo:8453": [
+[
+"woonden",
+1
+]
+],
+"hbo:8478": [
+[
+"under",
+8
+],
+[
+"stede",
+2
+],
+[
+"an stede",
+2
+],
+[
+"an ju stede fon",
+1
+],
+[
+"undern an",
+1
+],
+[
+"foar",
+1
+],
+[
+"uum",
+1
+],
+[
+"instede",
+1
+]
+],
+"hbo:8482": [
+[
+"underste",
+1
+]
+],
+"hbo:8484": [
+[
+"midde",
+1
+]
+],
+"hbo:8492": [
+[
+"wien",
+1
+]
+],
+"hbo:8518": [
+[
+"hongje läiten",
+1
+]
+],
+"hbo:8519": [
+[
+"gnurjen",
+3
+]
+],
+"hbo:8522": [
+[
+"piele",
+1
+]
+],
+"hbo:8535": [
+[
+"rauelken",
+1
+]
+],
+"hbo:8543": [
+[
+"jäärsene",
+1
+]
+],
+"hbo:8544": [
+[
+"staalte",
+1
+]
+],
+"hbo:8548": [
+[
+"stedig",
+1
+]
+],
+"hbo:8549": [
+[
+"skeeldloos",
+1
+],
+[
+"fläk",
+1
+],
+[
+"sunder failer",
+1
+],
+[
+"hele",
+1
+],
+[
+"apgjuchtigaid",
+1
+]
+],
+"hbo:8552": [
+[
+"fälen",
+1
+],
+[
+"wai",
+1
+],
+[
+"eende wieren",
+1
+],
+[
+"heel",
+1
+],
+[
+"uurgeen",
+1
+]
+],
+"hbo:8569": [
+[
+"ferträit",
+1
+]
+],
+"hbo:8574": [
+[
+"oavene",
+1
+]
+],
+"hbo:8582": [
+[
+"ferdwäälde sik",
+1
+],
+[
+"ferdwälen",
+1
+]
+],
+"hbo:8585": [
+[
+"groawen",
+2
+]
+],
+"hbo:8591": [
+[
+"dreeuwen spot",
+1
+]
+],
+"hbo:8596": [
+[
+"seteltrummele",
+2
+],
+[
+"seteltrummel",
+1
+]
+],
+"hbo:8609": [
+[
+"baanden touhope",
+1
+]
+],
+"hbo:8610": [
+[
+"pakkede",
+1
+],
+[
+"níemet fääst",
+1
+],
+[
+"grepen",
+1
+]
+],
+"hbo:8628": [
+[
+"lieten kloange",
+4
+],
+[
+"kloangen",
+3
+],
+[
+"blosen",
+1
+]
+],
+"hbo:8639": [
+[
+"joopen släip",
+1
+]
+],
+"hbo:8641": [
+[
+"offerjääfte",
+2
+]
+],
+"hbo:8643": [
+[
+"skreeuw",
+1
+],
+[
+"jubelde",
+1
+]
+],
+"hbo:8646": [
+[
+"terach",
+1
+]
+],
+"hbo:8659": [
+[
+"tarschisch",
+1
+]
+],
+"hbo:8664": [
+[
+"tischbiter",
+1
+]
+],
+"hbo:8668": [
+[
+"räddenge",
+1
+]
+],
+"hbo:8669": [
+[
+"ferloangjen",
+1
+]
+],
+"hbo:8671": [
+[
+"njœgende",
+2
+]
+]
+}
+}
